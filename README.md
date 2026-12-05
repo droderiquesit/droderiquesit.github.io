@@ -1,15 +1,17 @@
-# David Roderiques — personal site
+# droderiquesit.github.io
 
-Static GitHub Pages site: one page, profile photo, LinkedIn and GitHub links.
+Personal marketing site for David Roderiques. Plain HTML, CSS and a few lines of
+JavaScript, served by GitHub Pages from the `site` branch. No build step.
 
-## Publish
-
-1. Push this repository to GitHub as `droderiquesit.github.io` (public).
-2. Settings → Pages → Source: *Deploy from a branch*, branch `site`, folder `/ (root)`.
-3. Site serves at https://droderiquesit.github.io within a minute or two.
+Live: https://droderiquesit.github.io
 
 ## Edit
 
-- `index.html` — name, tagline, bio, LinkedIn URL.
-- `avatar.jpg` — replace with your LinkedIn profile photo (square, ≥400px).
-- `style.css` — colours and layout.
+| What | Where |
+|---|---|
+| Headline, about, principles, projects, interests, links | `index.html` |
+| Colours, type, layout | `style.css` (tokens at the top) |
+| Scroll reveal and the stage animation | `script.js` |
+| Photo | `avatar.jpg` (square, 400px or larger) |
+
+Commit to `site`; Pages redeploys within about a minute.
