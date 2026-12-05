@@ -2,10 +2,10 @@
  *  field hides its section instead of breaking the page. */
 export interface Link { label: string; href?: string; requires?: keyof Links; primary?: boolean }
 export interface Links { linkedin?: string; github?: string; medium?: string; email?: string; calendar?: string; resumePdf?: string }
-export interface Highlight { value: number; suffix?: string; label: string }
+export interface Highlight { value: number; prefix?: string; suffix?: string; label: string }
 export interface Job { company: string; title: string; location?: string; start?: string; end?: string; summary?: string; bullets?: string[]; tags?: string[] }
-export interface Project { name: string; kind?: string; featured?: boolean; summary: string; facts?: string[]; stack?: string[]; url?: string; stages?: string[] }
-export interface AiSkill { name: string; level: number; note?: string }
+export interface Project { name: string; kind?: string; featured?: boolean; summary: string; outcome?: string; facts?: string[]; stack?: string[]; url?: string }
+export interface AiSkill { name: string; level?: number; note?: string }
 export interface SkillGroup { group: string; items: string[] }
 export interface Certification { name: string; issuer?: string; year?: string; url?: string }
 export interface Education { school: string; degree?: string; field?: string; year?: string }
@@ -18,6 +18,7 @@ export interface Profile {
   tagline?: string;
   location?: string;
   summary?: string;
+  about?: string[];
   openTo?: string[];
   links?: Links;
   analytics?: { goatcounter?: string };

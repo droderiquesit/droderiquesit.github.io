@@ -75,21 +75,21 @@ export class AskService {
     const has = (...w: string[]) => w.some((x) => s.includes(x));
     const lines: string[] = [];
 
-    if (has('built', 'project', 'work on', 'portfolio', 'quantum', 'platform')) {
+    if (has('built', 'project', 'work on', 'portfolio', 'quantum', 'platform', 'result', 'achiev', 'deliver', 'impact')) {
       lines.push('Projects:');
-      (p.projects ?? []).slice(0, 4).forEach((x) => lines.push(`• ${x.name}: ${x.summary}`));
+      (p.projects ?? []).slice(0, 5).forEach((x) => lines.push(`• ${x.name}: ${x.outcome ?? x.summary}`));
     }
     if (has('ai', 'llm', 'claude', 'agent', 'machine learning', 'model')) {
       lines.push('AI skills:');
-      (p.aiSkills ?? []).forEach((x) => lines.push(`• ${x.name} (${x.level}/5)${x.note ? ' — ' + x.note : ''}`));
+      (p.aiSkills ?? []).forEach((x) => lines.push(`• ${x.name}${x.note ? ' — ' + x.note : ''}`));
     }
     if (has('cert', 'qualif', 'credential', 'course')) {
       lines.push('Certifications:');
       (p.certifications ?? []).forEach((x) => lines.push(`• ${x.name}${x.issuer ? ', ' + x.issuer : ''}${x.year ? ' (' + x.year + ')' : ''}`));
     }
-    if (has('experience', 'job', 'role', 'work', 'career', 'company', 'harbourvest', 'employ')) {
+    if (has('experience', 'job', 'role', 'career', 'company', 'harbourvest', 'bose', 'employ', ' do ')) {
       lines.push('Experience:');
-      (p.experience ?? []).forEach((x) => lines.push(`• ${x.title}, ${x.company}${x.end ? ' (' + [x.start, x.end].filter(Boolean).join('–') + ')' : ''}: ${x.summary ?? ''}`));
+      (p.experience ?? []).forEach((x) => lines.push(`• ${x.title}, ${x.company} (${[x.start, x.end].filter(Boolean).join(' – ')}): ${x.summary ?? ''}`));
     }
     if (has('skill', 'stack', 'language', 'rust', 'cloud', 'terraform')) {
       lines.push('Skills:');
@@ -102,7 +102,7 @@ export class AskService {
     }
     if (has('educat', 'school', 'university', 'degree', 'study')) {
       lines.push('Education:');
-      (p.education ?? []).forEach((x) => lines.push(`• ${x.school}${x.degree ? ', ' + x.degree : ''}${x.year ? ' (' + x.year + ')' : ''}`));
+      (p.education ?? []).forEach((x) => lines.push(`• ${[x.degree, x.field].filter(Boolean).join(' ')}, ${x.school}${x.year ? ' (' + x.year + ')' : ''}`));
     }
     if (has('where', 'location', 'based', 'live', 'boston')) lines.push(`Based in ${p.location ?? 'Boston, MA'}.`);
     if (has('who', 'about', 'summary', 'introduce') || !lines.length) {

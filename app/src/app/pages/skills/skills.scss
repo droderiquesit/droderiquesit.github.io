@@ -17,3 +17,9 @@ input:focus { outline: 2px solid var(--accent); border-color: transparent; }
 .cert { display: flex; gap: .9rem; align-items: center; padding: 1rem 1.2rem; }
 .cert small { display: block; }
 .badge { width: 34px; height: 34px; border-radius: 50%; background: var(--accent); color: var(--accent-ink); display: grid; place-items: center; font-weight: 700; flex: none; }
+
+.ai-grid { display: grid; gap: .8rem; }
+.ai-grid .card { padding: 1.1rem 1.2rem; }
+.ai-grid p { margin: .3rem 0 0; font-size: .9rem; }
+@media (min-width: 701px) { .ai-grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 1001px) { .ai-grid { grid-template-columns: repeat(3, 1fr); } }

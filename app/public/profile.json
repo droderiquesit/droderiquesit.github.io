@@ -1,13 +1,20 @@
 {
   "name": "David Roderiques",
   "headline": "Head of Application Management Services · HarbourVest Partners",
-  "tagline": "I build systems that can explain themselves.",
   "location": "Greater Boston, MA",
-  "summary": "Technology leader running application management and site reliability for a global private-markets investment firm, and builder of reproducible, auditable AI and quantum research platforms in Rust on Google Cloud. I care about systems that can say why they did what they did.",
-  "openTo": ["Advisory and board conversations", "Speaking on AI governance and reliability", "Senior platform and AI leadership roles"],
+  "summary": "Technology leader with 12+ years in enterprise applications, cloud and site reliability across financial services and consumer technology. I lead a 20-person organization at HarbourVest Partners that keeps business-critical systems running, and I am bringing AI into how our teams build and operate them.",
+  "about": [
+    "At HarbourVest Partners I run application management for a global private-markets firm: five internal staff and 15 nearshore engineers covering application support, integrations, site reliability and cloud operations, including Workday and Salesforce. I sit on the Architecture Review Board and the Change Control Board.",
+    "Before this role I built the firm's shared DevOps and platform function, and earlier a global site reliability team at Bose. The thread through all of it: give every critical service an owner, an objective and a runbook, then automate the toil away.",
+    "Today that includes AI. I introduced Claude Code, GitHub Copilot and Cursor to our engineers, and I am leading an MCP gateway so AI tools reach internal systems only through scoped, authenticated and audited access."
+  ],
+  "openTo": [
+    "Director and VP roles in technology operations, platform and AI engineering",
+    "Conversations on adopting AI safely in regulated environments"
+  ],
 
   "links": {
-    "linkedin": "https://www.linkedin.com/in/davidroderiques/",
+    "linkedin": "https://www.linkedin.com/in/droderiques/",
     "github": "https://github.com/droderiquesit",
     "medium": "",
     "email": "",
@@ -15,28 +22,28 @@
     "resumePdf": ""
   },
 
-  "analytics": { "goatcounter": "" },
+  "analytics": { "goatcounter": "droderiques" },
 
   "ai": {
     "apiBase": "",
-    "assistantName": "Ask David's assistant",
+    "assistantName": "Ask about David",
     "suggested": [
-      "What has David built?",
-      "What is his experience with AI?",
-      "Which certifications does he hold?",
-      "What roles is he open to?"
+      "What does David do at HarbourVest?",
+      "How has he used AI with his teams?",
+      "What results has he delivered?",
+      "Which certifications does he hold?"
     ]
   },
 
   "highlights": [
-    { "value": 8,   "suffix": "",  "label": "stage decision loop, every step logged" },
-    { "value": 70,  "suffix": "+", "label": "Rust crates in one workspace" },
-    { "value": 300, "suffix": "+", "label": "architecture decision records" },
-    { "value": 0,   "suffix": "",  "label": "live orders. Paper trading, by construction" }
+    { "value": 500, "prefix": "$", "suffix": "K+", "label": "annual cloud savings" },
+    { "value": 40, "suffix": "%", "label": "fewer high-severity incidents" },
+    { "value": 44, "suffix": "%", "label": "faster recovery (MTTR)" },
+    { "value": 20, "suffix": "", "label": "people led, internal and nearshore" }
   ],
 
   "actions": [
-    { "label": "Connect on LinkedIn", "href": "https://www.linkedin.com/in/davidroderiques/", "primary": true },
+    { "label": "Connect on LinkedIn", "href": "https://www.linkedin.com/in/droderiques/", "primary": true },
     { "label": "Follow on GitHub", "href": "https://github.com/droderiquesit" },
     { "label": "Read on Medium", "requires": "medium" },
     { "label": "Download résumé (PDF)", "requires": "resumePdf" },
@@ -49,104 +56,173 @@
       "company": "HarbourVest Partners",
       "title": "Head of Application Management Services",
       "location": "Boston, MA",
-      "start": "",
+      "start": "Jan 2026",
       "end": "Present",
-      "summary": "Application management and operational reliability for a global private-markets investment firm.",
+      "summary": "Lead five internal staff and 15 nearshore engineers across application management, integrations, site reliability and cloud operations.",
       "bullets": [
-        "Lead application management for the firm's investment, finance and client platforms.",
-        "Helped stand up a newly formed site reliability engineering team: on-call, observability and incident practice.",
-        "Drive DevOps and delivery automation across a regulated, multi-vendor application estate."
+        "Own budget, vendors and capacity; hired 10 engineers and promoted three.",
+        "Set service ownership, SLOs and runbooks across 30+ critical services: high-severity incidents down 40%, mean time to recovery down 44%.",
+        "Replaced manual Salesforce releases with Copado automation: release time 90 to 25 minutes, monthly to weekly.",
+        "Introduced Claude Code, GitHub Copilot and Cursor; leading an MCP gateway for scoped, audited AI access to internal systems.",
+        "Serve on the Architecture Review Board and Change Control Board; keep regulated systems SDLC audit-ready."
       ],
-      "tags": ["Leadership", "SRE", "DevOps", "Financial services"]
+      "tags": ["Leadership", "Workday", "Salesforce", "SRE", "AI adoption"]
+    },
+    {
+      "company": "HarbourVest Partners",
+      "title": "Engineering Manager, DevOps & Platform",
+      "location": "Boston, MA",
+      "start": "Apr 2022",
+      "end": "Jan 2026",
+      "summary": "Built and led the shared DevOps and platform function across AWS and Azure.",
+      "bullets": [
+        "Standardized testing, security checks and releases for 15+ services: monthly to twice-weekly releases.",
+        "Cut annual cloud spend 35% ($500K+) through usage analysis and rightsizing.",
+        "Reusable Terraform for 50+ microservices: provisioning 70% faster.",
+        "12 Datadog templates across 40+ apps and 200+ components: monitoring setup from two days to under four hours.",
+        "Onboarded 20 teams to shared workflow orchestration, with Power BI delivery dashboards for leadership."
+      ],
+      "tags": ["AWS", "Azure", "Terraform", "Datadog", "FinOps"]
+    },
+    {
+      "company": "Bose Corporation",
+      "title": "Engineering Manager, Site Reliability",
+      "location": "Greater Boston, MA",
+      "start": "Oct 2021",
+      "end": "Apr 2022",
+      "summary": "Built a global SRE function supporting 50 development teams and consumer web and e-commerce platforms on Google Cloud.",
+      "bullets": [
+        "Established 24/7 on-call, service ownership, error budgets and blameless postmortems: 99.99% availability.",
+        "Led engineering remediation after a major security incident: production incidents down about 50%.",
+        "Selected Istio for a multi-cluster Kubernetes platform to give engineers traffic visibility and routing control."
+      ],
+      "tags": ["GCP", "Kubernetes", "Istio", "SRE"]
+    },
+    {
+      "company": "HarbourVest Partners",
+      "title": "Senior DevOps Engineer",
+      "location": "Boston, MA",
+      "start": "Jul 2016",
+      "end": "Oct 2021",
+      "summary": "Moved the firm's enterprise applications to the cloud.",
+      "bullets": [
+        "Migrated 15 financial applications to the cloud without downtime.",
+        "Built an Amazon EKS platform with network policies, RBAC and automated rollback for regulated workloads.",
+        "Tuned a slow reporting job end to end: 45 minutes down to two."
+      ],
+      "tags": ["AWS", "EKS", "Migration"]
+    },
+    {
+      "company": "Revenue Solutions, Inc.",
+      "title": "Backend Development Consultant",
+      "location": "",
+      "start": "Jan 2014",
+      "end": "Jul 2016",
+      "summary": "Backend services and integrations for government revenue systems.",
+      "bullets": [
+        "Built Python and Java services; improved financial data processing, database performance and production reliability."
+      ],
+      "tags": ["Python", "Java", "SQL"]
     }
   ],
 
   "projects": [
     {
-      "name": "PEOS Quantum AI Platform",
-      "kind": "Open source · Rust",
+      "name": "MCP gateway for AI tools",
+      "kind": "AI",
       "featured": true,
-      "summary": "A multi-regional AI and quantum research platform for investment decisions, built as a machine investment organisation rather than a trading bot. Eight stages run in one cycle; every event carries one correlation id, so any decision can be rebuilt from the log by a single key.",
-      "facts": [
-        "Two brains: a fast brain that may never call a language model, enforced at start-up, and a deep brain for research and simulation.",
-        "Paper trading by construction: Terraform, the composition roots and the type system each refuse a live ceiling independently.",
-        "A classical baseline every time a quantum path runs. Attribution is exact; confidence is arithmetic.",
-        "Seven regional cells that keep deciding inside their envelope when the centre is unreachable."
-      ],
-      "stack": ["Rust 2024", "Next.js", "Cloud Run", "Terraform", "Workload Identity", "Binary Authorization", "Argo CD"],
-      "url": "https://github.com/droderiquesit/quantum-ai-platform",
-      "stages": ["Sense", "Understand", "Discover", "Reason", "Simulate", "Decide", "Act", "Learn"]
+      "summary": "A Model Context Protocol gateway that lets AI assistants reach approved internal systems only through scoped, authenticated and auditable access.",
+      "outcome": "AI tools on real systems, with access control and an audit trail.",
+      "stack": ["Model Context Protocol", "Claude Code", "Microsoft Entra ID"]
     },
     {
-      "name": "Agent panel with separated duties",
-      "kind": "AI systems",
-      "summary": "A panel of research, risk and adversarial-review agents with budgets and role manifests. No agent may hold the permission to raise autonomy; whoever proposes cannot approve. Every numeric fact an agent emits is observed or computed, never invented.",
-      "stack": ["Claude API", "Tool use", "Role manifests", "Cost router"],
-      "url": "https://github.com/droderiquesit/quantum-ai-platform"
+      "name": "AI-assisted engineering rollout",
+      "kind": "AI",
+      "summary": "Introduced Claude Code, GitHub Copilot and Cursor into engineering workflows across application teams.",
+      "outcome": "AI pair-programming adopted inside a regulated SDLC.",
+      "stack": ["Claude Code", "GitHub Copilot", "Cursor"]
     },
     {
-      "name": "Supply-chain-governed delivery",
-      "kind": "Platform engineering",
-      "summary": "Dependency allow-lists argued in ADRs, signed and attested images, Binary Authorization, and a GitOps control plane. Nothing reaches production that cannot say where it came from.",
-      "stack": ["GitHub Actions", "Cosign", "SBOM", "Kargo", "Argo CD"],
-      "url": "https://github.com/droderiquesit/quantum-ai-platform"
+      "name": "Reliability program",
+      "kind": "Reliability",
+      "summary": "Service ownership, service-level objectives and runbooks for 30+ critical services, reviewed monthly with business leaders.",
+      "outcome": "Sev-1/2 incidents down 40%; MTTR from 80 to 45 minutes.",
+      "stack": ["SLOs", "Runbooks", "Datadog", "ServiceNow"]
     },
     {
-      "name": "Telemetry at the seam",
+      "name": "Salesforce release automation",
+      "kind": "Delivery",
+      "summary": "Replaced manual Salesforce integration and release work with Copado automation, version control and testing; modernized 10 production services.",
+      "outcome": "Releases from 90 to 25 minutes; monthly to weekly.",
+      "stack": ["Salesforce", "Copado", "Containers"]
+    },
+    {
+      "name": "Cloud cost and shared platform",
+      "kind": "Cloud",
+      "summary": "A shared AWS and Azure platform for 50+ microservices on reusable Terraform modules, then rightsizing against real demand.",
+      "outcome": "35% lower cloud spend ($500K+ a year); provisioning 70% faster.",
+      "stack": ["AWS", "Azure", "Terraform"]
+    },
+    {
+      "name": "Monitoring as templates",
       "kind": "Observability",
-      "summary": "Metrics recorded where a fact becomes known, with bounded label cardinality and a test per recording site. Health endpoints that report real readiness, not process liveness.",
-      "stack": ["Prometheus exposition", "Cloud Monitoring", "Rust"],
-      "url": "https://github.com/droderiquesit/quantum-ai-platform"
+      "summary": "Replaced one-off monitors with 12 templates covering 40+ applications and 200+ infrastructure components.",
+      "outcome": "New-service monitoring from two days to under four hours.",
+      "stack": ["Datadog", "OpenTelemetry"]
     },
     {
-      "name": "This site",
-      "kind": "Angular · Node",
-      "summary": "Angular front end on GitHub Pages with a Node service that lets visitors ask questions about this profile, answered by Claude from the same data that renders the page.",
-      "stack": ["Angular", "TypeScript", "Node.js", "Claude API"],
-      "url": "https://github.com/droderiquesit/droderiquesit.github.io"
+      "name": "Global SRE function at Bose",
+      "kind": "Reliability",
+      "summary": "On-call, error budgets and postmortems for 50 development teams running consumer and e-commerce services on Google Cloud.",
+      "outcome": "99.99% availability; production incidents down about half.",
+      "stack": ["GCP", "Kubernetes", "Istio"]
+    },
+    {
+      "name": "PEOS Quantum AI Platform",
+      "kind": "Personal R&D",
+      "summary": "Open-source Rust research platform: an eight-stage AI decision loop that logs every step, trades on paper only, and checks every quantum result against a classical baseline.",
+      "outcome": "A testbed for auditable, governed AI agents.",
+      "stack": ["Rust", "Google Cloud", "Claude API", "Terraform"],
+      "url": "https://github.com/droderiquesit/quantum-ai-platform"
     }
   ],
 
   "aiSkills": [
-    { "name": "LLM application design", "level": 5, "note": "Prompting, tool use, structured outputs, streaming, evals" },
-    { "name": "Agent systems", "level": 5, "note": "Multi-agent panels, role manifests, budgets, separation of duties" },
-    { "name": "Claude API", "level": 5, "note": "Messages API, caching, adaptive thinking, fallbacks" },
-    { "name": "Retrieval and grounding", "level": 4, "note": "Grounded answers, citations, provenance of every number" },
-    { "name": "AI governance and safety", "level": 5, "note": "Kill switches, no self-escalation, auditable decision logs" },
-    { "name": "Model routing and cost control", "level": 4, "note": "Deterministic checks never routed to a model; rung selection with rationale" },
-    { "name": "Quantum optimisation", "level": 3, "note": "QAOA against a classical baseline, every time" },
-    { "name": "Python for AI", "level": 4, "note": "Certified 2025" }
+    { "name": "AI-assisted engineering", "note": "Rolled out Claude Code, GitHub Copilot and Cursor to engineering teams" },
+    { "name": "Model Context Protocol", "note": "Leading an MCP gateway with scoped, authenticated, audited access" },
+    { "name": "AI governance", "note": "Access control, audit trails and human approval for AI actions in a regulated firm" },
+    { "name": "LLM applications", "note": "Claude API with streaming, tool use and prompt caching; this site's assistant" },
+    { "name": "Agent systems", "note": "Multi-agent research platform with separated duties and budgets" },
+    { "name": "Workflow automation", "note": "Copado, GitHub Actions and shared orchestration for 20 teams" }
   ],
 
   "skills": [
-    { "group": "Leadership", "items": ["Application management", "SRE and incident practice", "Vendor and platform governance", "Agile delivery", "Team building"] },
-    { "group": "Engineering", "items": ["Rust", "TypeScript", "Angular", "Next.js", "Node.js", "Python", "Event sourcing", "Terraform", "GitHub Actions"] },
-    { "group": "Cloud and security", "items": ["Google Cloud", "Cloud Run", "Workload Identity", "Binary Authorization", "Secret Manager", "Argo CD", "Zero-trust egress"] },
-    { "group": "Domain", "items": ["Private markets", "Risk controls", "Market microstructure", "Regulated change management"] }
+    { "group": "Leadership", "items": ["Hiring and team building", "Nearshore and vendor management", "Budget ownership", "Executive partnership", "Architecture and change boards"] },
+    { "group": "Reliability and operations", "items": ["SRE", "SLOs and error budgets", "Incident and problem management", "ITIL / ITSM", "Disaster recovery", "24/7 on-call"] },
+    { "group": "Cloud and platform", "items": ["AWS", "Azure", "GCP", "Kubernetes (EKS, AKS)", "Istio", "Terraform", "GitHub Actions", "Argo CD"] },
+    { "group": "Observability", "items": ["Datadog", "OpenTelemetry", "PagerDuty", "Power BI"] },
+    { "group": "Enterprise applications", "items": ["Workday", "Salesforce", "Copado", "ServiceNow", "Microsoft Entra ID"] },
+    { "group": "Engineering", "items": ["Python", "Java", "SQL", "Rust", "TypeScript"] }
   ],
 
   "certifications": [
-    { "name": "Scrum certification", "issuer": "", "year": "2024", "url": "" },
-    { "name": "AI and Python certification", "issuer": "", "year": "2025", "url": "" }
+    { "name": "Certified Artificial Intelligence Professional (CAIP)" },
+    { "name": "Certified Project Director (CPD)" },
+    { "name": "Six Sigma Black Belt" },
+    { "name": "Professional Scrum Product Owner II", "issuer": "Scrum.org" },
+    { "name": "Professional Scrum Master II", "issuer": "Scrum.org" },
+    { "name": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services" },
+    { "name": "Microsoft Azure Fundamentals (AZ-900)", "issuer": "Microsoft" }
   ],
 
   "education": [
-    { "school": "Northeastern University", "degree": "", "field": "", "year": "" }
-  ],
-
-  "principles": [
-    { "title": "Say why", "text": "Every component, comment and commit names the failure it exists to stop." },
-    { "title": "Refuse rather than guess", "text": "Validate inputs; never silently correct them." },
-    { "title": "Fail closed", "text": "Every default is the restrictive one. Relaxing a control stops the process." },
-    { "title": "Make it structural", "text": "A guarantee the type system holds beats one a runtime check holds, which beats a comment." },
-    { "title": "Measure against a baseline", "text": "Novel methods run beside the classical baseline every time." },
-    { "title": "Evidence, not assertion", "text": "A check passed when its output was read, not when it was expected to pass." }
+    { "school": "University of the People", "degree": "M.S.", "field": "Information Technology", "year": "2025" },
+    { "school": "Northeastern University", "degree": "B.S.", "field": "Business Administration and Management", "year": "2014" }
   ],
 
   "interests": [
-    { "title": "Agentic systems with accountability", "text": "Panels of agents with separated duties, budgets, and numbers that are observed or computed, never invented." },
-    { "title": "Quantum methods, honestly measured", "text": "QAOA and optimisation heuristics judged against the classical baseline they have to beat." },
-    { "title": "Safety as architecture", "text": "Kill switches that are asymmetric to trip, controls that cannot be escalated from inside, logs that cannot be rewritten." },
+    { "title": "AI that can be audited", "text": "Agents with separated duties, scoped access and a record of why they acted." },
+    { "title": "Reliability as a habit", "text": "Owners, objectives and runbooks before heroics." },
     { "title": "Boston", "text": "Where the traffic is as bad as my merge conflicts." }
   ],
 

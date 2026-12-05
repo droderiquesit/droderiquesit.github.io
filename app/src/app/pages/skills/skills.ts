@@ -6,7 +6,7 @@ import { Reveal } from '../../shared/reveal.directive';
 export class Skills {
   readonly p = inject(ProfileService).profile;
   readonly q = signal('');
-  readonly ai = computed(() => [...(this.p().aiSkills ?? [])].sort((a, b) => b.level - a.level));
+  readonly ai = computed(() => this.p().aiSkills ?? []);
   readonly groups = computed(() => {
     const s = this.q().trim().toLowerCase();
     return (this.p().skills ?? [])

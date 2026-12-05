@@ -13,7 +13,8 @@ import { CountUp } from '../../shared/count-up.directive';
 export class Home {
   readonly profiles = inject(ProfileService);
   readonly p = this.profiles.profile;
-  readonly featured = computed(() => (this.p().projects ?? []).find((x) => x.featured) ?? (this.p().projects ?? [])[0]);
-  readonly topAi = computed(() => [...(this.p().aiSkills ?? [])].sort((a, b) => b.level - a.level).slice(0, 4));
+  readonly current = computed(() => (this.p().experience ?? [])[0]);
+  readonly selected = computed(() => (this.p().projects ?? []).filter((x) => x.kind !== 'Personal R&D').slice(0, 3));
+  readonly ai = computed(() => (this.p().aiSkills ?? []).slice(0, 4));
   readonly links = computed(() => this.p().links ?? {});
 }

@@ -27,6 +27,14 @@ export class AnalyticsService {
       window.goatcounter?.count({ path: (e as NavigationEnd).urlAfterRedirects, title: document.title });
     });
     s.addEventListener('load', () => window.goatcounter?.count({ path: location.pathname, title: document.title }));
+    // Count clicks on links that leave the site, so the dashboard shows which
+    // calls to action people use: "out-linkedin.com", "out-github.com", "mailto".
+    document.addEventListener('click', (ev) => {
+      const a = (ev.target as Element | null)?.closest?.('a[href]') as HTMLAnchorElement | null;
+      if (!a) return;
+      if (a.protocol === 'mailto:') { this.event('mailto'); return; }
+      if (a.host && a.host !== location.host) this.event(`out-${a.hostname.replace(/^www\./, '')}`);
+    }, { capture: true });
   }
 
   event(name: string): void {

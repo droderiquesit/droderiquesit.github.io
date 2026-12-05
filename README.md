@@ -36,7 +36,9 @@ themselves, and an action button appears only when its link is filled.
 | `ai.suggested` | Starter questions shown in the assistant |
 | `analytics.goatcounter` | GoatCounter site code. Empty means no analytics script is loaded |
 | `articles.mediumHandle`, `links.medium` | The Writing page, fed live from Medium's RSS |
-| `highlights` | The four animated figures on the home page |
+| `highlights` | The four animated figures on the home page (`prefix`, `value`, `suffix`) |
+| `about` | The About paragraphs on the home page; the first is set large |
+| `projects[].outcome` | One line saying what changed, shown in bold on each project |
 
 ## The AI assistant
 
@@ -51,13 +53,24 @@ Deploying the server is one `gcloud run deploy` command; see `server/README.md`.
 
 ## Visitor analytics
 
-GoatCounter: free for personal use, no cookies, no consent banner. It shows
-page views per route, referrers, countries, browsers and screen sizes, plus two
-events this site sends: `ask-open` and `ask-question`. It does not identify
-individual visitors. Nothing on a static site can.
+GoatCounter (open source, EUPL): free for personal use, no cookies, no consent
+banner. It shows page views per route, referrers, countries, browsers and
+screen sizes, plus events this site sends:
 
-1. Sign up at https://www.goatcounter.com and pick a site code.
-2. Put it in `profile.json` under `analytics.goatcounter`, publish.
+- `ask-open`, `ask-question` — the AI panel was opened, a question was asked
+- `out-linkedin.com`, `out-github.com`, `out-<host>` — a click that left the site
+- `mailto` — a click on an email link
+
+It does not identify individual visitors. Nothing on a static site can.
+
+`profile.json` already sets the site code to `droderiques`, so counting starts
+the moment that code exists:
+
+1. Sign up at https://www.goatcounter.com and choose `droderiques` as the
+   site code (dashboard at https://droderiques.goatcounter.com). If the code is
+   taken, pick another and change `analytics.goatcounter`, then publish.
+2. Settings, Email reports: choose weekly or monthly. GoatCounter then emails
+   you the views, top pages, referrers and events.
 
 ## Photo
 
