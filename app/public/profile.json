@@ -2,17 +2,16 @@
   "name": "David Roderiques",
   "headline": "Head of Application Management Services · HarbourVest Partners",
   "location": "Greater Boston, MA",
-  "summary": "Technology leader with 12+ years in enterprise applications, cloud and site reliability across financial services and consumer technology. I lead a 20-person organization at HarbourVest Partners that keeps business-critical systems running, and I am bringing AI into how our teams build and operate them.",
+  "summary": "Technology leader with 12+ years in cloud platforms, observability and site reliability across financial services and consumer technology. I lead a 20-person organization at HarbourVest Partners, and I am bringing AI into how our teams build, run and watch production systems.",
   "about": [
-    "At HarbourVest Partners I run application management for a global private-markets firm: five internal staff and 15 nearshore engineers covering application support, integrations, site reliability and cloud operations, including Workday and Salesforce. I sit on the Architecture Review Board and the Change Control Board.",
-    "Before this role I built the firm's shared DevOps and platform function, and earlier a global site reliability team at Bose. The thread through all of it: give every critical service an owner, an objective and a runbook, then automate the toil away.",
-    "Today that includes AI. I introduced Claude Code, GitHub Copilot and Cursor to our engineers, and I am leading an MCP gateway so AI tools reach internal systems only through scoped, authenticated and audited access."
+    "At HarbourVest Partners I lead five internal staff and 15 nearshore engineers across platform, site reliability, cloud operations and application support for a global private-markets firm. I sit on the Architecture Review Board and the Change Control Board.",
+    "Before this role I built the firm's shared DevOps and platform function and turned monitoring into code: 12 Datadog templates covering 40+ applications and 200+ components, so a new service is observable in hours, not days. Earlier I built a global site reliability team at Bose. The thread through all of it: every critical service has an owner, an objective, a dashboard and a runbook.",
+    "Now the same discipline applies to AI. I introduced Claude Code, GitHub Copilot and Cursor to our engineers, and I am leading an MCP gateway so AI tools reach internal systems only through scoped, authenticated and audited access."
   ],
   "openTo": [
-    "Director and VP roles in technology operations, platform and AI engineering",
+    "Director and VP roles in AI, platform engineering and observability",
     "Conversations on adopting AI safely in regulated environments"
   ],
-
   "links": {
     "linkedin": "https://www.linkedin.com/in/droderiques/",
     "github": "https://github.com/droderiquesit",
@@ -21,36 +20,69 @@
     "calendar": "",
     "resumePdf": ""
   },
-
-  "analytics": { "goatcounter": "droderiques" },
-
+  "analytics": {
+    "goatcounter": "droderiques"
+  },
   "ai": {
     "apiBase": "",
     "assistantName": "Ask about David",
     "suggested": [
-      "What does David do at HarbourVest?",
-      "How has he used AI with his teams?",
+      "How has David used AI with his teams?",
+      "How does he approach observability?",
       "What results has he delivered?",
       "Which certifications does he hold?"
     ]
   },
-
   "highlights": [
-    { "value": 500, "prefix": "$", "suffix": "K+", "label": "annual cloud savings" },
-    { "value": 40, "suffix": "%", "label": "fewer high-severity incidents" },
-    { "value": 44, "suffix": "%", "label": "faster recovery (MTTR)" },
-    { "value": 20, "suffix": "", "label": "people led, internal and nearshore" }
+    {
+      "value": 500,
+      "prefix": "$",
+      "suffix": "K+",
+      "label": "annual cloud savings"
+    },
+    {
+      "value": 40,
+      "suffix": "%",
+      "label": "fewer high-severity incidents"
+    },
+    {
+      "value": 44,
+      "suffix": "%",
+      "label": "faster recovery (MTTR)"
+    },
+    {
+      "value": 200,
+      "suffix": "+",
+      "label": "components on templated monitoring"
+    }
   ],
-
   "actions": [
-    { "label": "Connect on LinkedIn", "href": "https://www.linkedin.com/in/droderiques/", "primary": true },
-    { "label": "Follow on GitHub", "href": "https://github.com/droderiquesit" },
-    { "label": "Read on Medium", "requires": "medium" },
-    { "label": "Download résumé (PDF)", "requires": "resumePdf" },
-    { "label": "Book a call", "requires": "calendar" },
-    { "label": "Email me", "requires": "email" }
+    {
+      "label": "Connect on LinkedIn",
+      "href": "https://www.linkedin.com/in/droderiques/",
+      "primary": true
+    },
+    {
+      "label": "Follow on GitHub",
+      "href": "https://github.com/droderiquesit"
+    },
+    {
+      "label": "Read on Medium",
+      "requires": "medium"
+    },
+    {
+      "label": "Download résumé (PDF)",
+      "requires": "resumePdf"
+    },
+    {
+      "label": "Book a call",
+      "requires": "calendar"
+    },
+    {
+      "label": "Email me",
+      "requires": "email"
+    }
   ],
-
   "experience": [
     {
       "company": "HarbourVest Partners",
@@ -58,15 +90,20 @@
       "location": "Boston, MA",
       "start": "Jan 2026",
       "end": "Present",
-      "summary": "Lead five internal staff and 15 nearshore engineers across application management, integrations, site reliability and cloud operations.",
+      "summary": "Lead five internal staff and 15 nearshore engineers across platform, site reliability, cloud operations and application support.",
       "bullets": [
         "Own budget, vendors and capacity; hired 10 engineers and promoted three.",
         "Set service ownership, SLOs and runbooks across 30+ critical services: high-severity incidents down 40%, mean time to recovery down 44%.",
-        "Replaced manual Salesforce releases with Copado automation: release time 90 to 25 minutes, monthly to weekly.",
         "Introduced Claude Code, GitHub Copilot and Cursor; leading an MCP gateway for scoped, audited AI access to internal systems.",
         "Serve on the Architecture Review Board and Change Control Board; keep regulated systems SDLC audit-ready."
       ],
-      "tags": ["Leadership", "Workday", "Salesforce", "SRE", "AI adoption"]
+      "tags": [
+        "Leadership",
+        "AI adoption",
+        "Platform",
+        "SRE",
+        "Observability"
+      ]
     },
     {
       "company": "HarbourVest Partners",
@@ -82,7 +119,13 @@
         "12 Datadog templates across 40+ apps and 200+ components: monitoring setup from two days to under four hours.",
         "Onboarded 20 teams to shared workflow orchestration, with Power BI delivery dashboards for leadership."
       ],
-      "tags": ["AWS", "Azure", "Terraform", "Datadog", "FinOps"]
+      "tags": [
+        "AWS",
+        "Azure",
+        "Terraform",
+        "Datadog",
+        "FinOps"
+      ]
     },
     {
       "company": "Bose Corporation",
@@ -96,7 +139,12 @@
         "Led engineering remediation after a major security incident: production incidents down about 50%.",
         "Selected Istio for a multi-cluster Kubernetes platform to give engineers traffic visibility and routing control."
       ],
-      "tags": ["GCP", "Kubernetes", "Istio", "SRE"]
+      "tags": [
+        "GCP",
+        "Kubernetes",
+        "Istio",
+        "SRE"
+      ]
     },
     {
       "company": "HarbourVest Partners",
@@ -110,7 +158,11 @@
         "Built an Amazon EKS platform with network policies, RBAC and automated rollback for regulated workloads.",
         "Tuned a slow reporting job end to end: 45 minutes down to two."
       ],
-      "tags": ["AWS", "EKS", "Migration"]
+      "tags": [
+        "AWS",
+        "EKS",
+        "Migration"
+      ]
     },
     {
       "company": "Revenue Solutions, Inc.",
@@ -122,10 +174,13 @@
       "bullets": [
         "Built Python and Java services; improved financial data processing, database performance and production reliability."
       ],
-      "tags": ["Python", "Java", "SQL"]
+      "tags": [
+        "Python",
+        "Java",
+        "SQL"
+      ]
     }
   ],
-
   "projects": [
     {
       "name": "MCP gateway for AI tools",
@@ -133,98 +188,223 @@
       "featured": true,
       "summary": "A Model Context Protocol gateway that lets AI assistants reach approved internal systems only through scoped, authenticated and auditable access.",
       "outcome": "AI tools on real systems, with access control and an audit trail.",
-      "stack": ["Model Context Protocol", "Claude Code", "Microsoft Entra ID"]
-    },
-    {
-      "name": "AI-assisted engineering rollout",
-      "kind": "AI",
-      "summary": "Introduced Claude Code, GitHub Copilot and Cursor into engineering workflows across application teams.",
-      "outcome": "AI pair-programming adopted inside a regulated SDLC.",
-      "stack": ["Claude Code", "GitHub Copilot", "Cursor"]
-    },
-    {
-      "name": "Reliability program",
-      "kind": "Reliability",
-      "summary": "Service ownership, service-level objectives and runbooks for 30+ critical services, reviewed monthly with business leaders.",
-      "outcome": "Sev-1/2 incidents down 40%; MTTR from 80 to 45 minutes.",
-      "stack": ["SLOs", "Runbooks", "Datadog", "ServiceNow"]
-    },
-    {
-      "name": "Salesforce release automation",
-      "kind": "Delivery",
-      "summary": "Replaced manual Salesforce integration and release work with Copado automation, version control and testing; modernized 10 production services.",
-      "outcome": "Releases from 90 to 25 minutes; monthly to weekly.",
-      "stack": ["Salesforce", "Copado", "Containers"]
-    },
-    {
-      "name": "Cloud cost and shared platform",
-      "kind": "Cloud",
-      "summary": "A shared AWS and Azure platform for 50+ microservices on reusable Terraform modules, then rightsizing against real demand.",
-      "outcome": "35% lower cloud spend ($500K+ a year); provisioning 70% faster.",
-      "stack": ["AWS", "Azure", "Terraform"]
+      "stack": [
+        "Model Context Protocol",
+        "Claude Code",
+        "Microsoft Entra ID"
+      ]
     },
     {
       "name": "Monitoring as templates",
       "kind": "Observability",
       "summary": "Replaced one-off monitors with 12 templates covering 40+ applications and 200+ infrastructure components.",
       "outcome": "New-service monitoring from two days to under four hours.",
-      "stack": ["Datadog", "OpenTelemetry"]
+      "stack": [
+        "Datadog",
+        "OpenTelemetry"
+      ]
+    },
+    {
+      "name": "Cloud cost and shared platform",
+      "kind": "Platform",
+      "summary": "A shared AWS and Azure platform for 50+ microservices on reusable Terraform modules, then rightsizing against real demand.",
+      "outcome": "35% lower cloud spend ($500K+ a year); provisioning 70% faster.",
+      "stack": [
+        "AWS",
+        "Azure",
+        "Terraform"
+      ]
+    },
+    {
+      "name": "AI-assisted engineering rollout",
+      "kind": "AI",
+      "summary": "Introduced Claude Code, GitHub Copilot and Cursor into engineering workflows across application teams.",
+      "outcome": "AI pair-programming adopted inside a regulated SDLC.",
+      "stack": [
+        "Claude Code",
+        "GitHub Copilot",
+        "Cursor"
+      ]
+    },
+    {
+      "name": "Reliability program",
+      "kind": "Reliability",
+      "summary": "Service ownership, service-level objectives and runbooks for 30+ critical services, reviewed monthly with business leaders.",
+      "outcome": "Sev-1/2 incidents down 40%; MTTR from 80 to 45 minutes.",
+      "stack": [
+        "SLOs",
+        "Runbooks",
+        "Datadog",
+        "ServiceNow"
+      ]
     },
     {
       "name": "Global SRE function at Bose",
       "kind": "Reliability",
       "summary": "On-call, error budgets and postmortems for 50 development teams running consumer and e-commerce services on Google Cloud.",
       "outcome": "99.99% availability; production incidents down about half.",
-      "stack": ["GCP", "Kubernetes", "Istio"]
+      "stack": [
+        "GCP",
+        "Kubernetes",
+        "Istio"
+      ]
     },
     {
       "name": "PEOS Quantum AI Platform",
       "kind": "Personal R&D",
       "summary": "Open-source Rust research platform: an eight-stage AI decision loop that logs every step, trades on paper only, and checks every quantum result against a classical baseline.",
       "outcome": "A testbed for auditable, governed AI agents.",
-      "stack": ["Rust", "Google Cloud", "Claude API", "Terraform"],
+      "stack": [
+        "Rust",
+        "Google Cloud",
+        "Claude API",
+        "Terraform"
+      ],
       "url": "https://github.com/droderiquesit/quantum-ai-platform"
     }
   ],
-
   "aiSkills": [
-    { "name": "AI-assisted engineering", "note": "Rolled out Claude Code, GitHub Copilot and Cursor to engineering teams" },
-    { "name": "Model Context Protocol", "note": "Leading an MCP gateway with scoped, authenticated, audited access" },
-    { "name": "AI governance", "note": "Access control, audit trails and human approval for AI actions in a regulated firm" },
-    { "name": "LLM applications", "note": "Claude API with streaming, tool use and prompt caching; this site's assistant" },
-    { "name": "Agent systems", "note": "Multi-agent research platform with separated duties and budgets" },
-    { "name": "Workflow automation", "note": "Copado, GitHub Actions and shared orchestration for 20 teams" }
+    {
+      "name": "AI-assisted engineering",
+      "note": "Rolled out Claude Code, GitHub Copilot and Cursor to engineering teams"
+    },
+    {
+      "name": "Model Context Protocol",
+      "note": "Leading an MCP gateway with scoped, authenticated, audited access"
+    },
+    {
+      "name": "AI governance",
+      "note": "Access control, audit trails and human approval for AI actions in a regulated firm"
+    },
+    {
+      "name": "LLM applications",
+      "note": "Claude API with streaming, tool use and prompt caching; this site's assistant"
+    },
+    {
+      "name": "Agent systems",
+      "note": "Multi-agent research platform with separated duties and budgets"
+    },
+    {
+      "name": "Workflow automation",
+      "note": "GitHub Actions pipelines and shared orchestration for 20 teams"
+    }
   ],
-
   "skills": [
-    { "group": "Leadership", "items": ["Hiring and team building", "Nearshore and vendor management", "Budget ownership", "Executive partnership", "Architecture and change boards"] },
-    { "group": "Reliability and operations", "items": ["SRE", "SLOs and error budgets", "Incident and problem management", "ITIL / ITSM", "Disaster recovery", "24/7 on-call"] },
-    { "group": "Cloud and platform", "items": ["AWS", "Azure", "GCP", "Kubernetes (EKS, AKS)", "Istio", "Terraform", "GitHub Actions", "Argo CD"] },
-    { "group": "Observability", "items": ["Datadog", "OpenTelemetry", "PagerDuty", "Power BI"] },
-    { "group": "Enterprise applications", "items": ["Workday", "Salesforce", "Copado", "ServiceNow", "Microsoft Entra ID"] },
-    { "group": "Engineering", "items": ["Python", "Java", "SQL", "Rust", "TypeScript"] }
+    {
+      "group": "Platform engineering",
+      "items": [
+        "AWS",
+        "Azure",
+        "GCP",
+        "Kubernetes (EKS, AKS)",
+        "Istio",
+        "Terraform",
+        "GitHub Actions",
+        "Argo CD",
+        "Microsoft Entra ID"
+      ]
+    },
+    {
+      "group": "Observability",
+      "items": [
+        "Datadog",
+        "OpenTelemetry",
+        "Monitoring as code",
+        "SLO dashboards",
+        "PagerDuty",
+        "Power BI"
+      ]
+    },
+    {
+      "group": "Reliability and operations",
+      "items": [
+        "SRE",
+        "SLOs and error budgets",
+        "Incident and problem management",
+        "ITIL / ITSM",
+        "Disaster recovery",
+        "24/7 on-call",
+        "ServiceNow"
+      ]
+    },
+    {
+      "group": "Leadership",
+      "items": [
+        "Hiring and team building",
+        "Nearshore and vendor management",
+        "Budget ownership",
+        "Executive partnership",
+        "Architecture and change boards"
+      ]
+    },
+    {
+      "group": "Engineering",
+      "items": [
+        "Python",
+        "Java",
+        "SQL",
+        "Rust",
+        "TypeScript"
+      ]
+    }
   ],
-
   "certifications": [
-    { "name": "Certified Artificial Intelligence Professional (CAIP)" },
-    { "name": "Certified Project Director (CPD)" },
-    { "name": "Six Sigma Black Belt" },
-    { "name": "Professional Scrum Product Owner II", "issuer": "Scrum.org" },
-    { "name": "Professional Scrum Master II", "issuer": "Scrum.org" },
-    { "name": "AWS Certified Cloud Practitioner", "issuer": "Amazon Web Services" },
-    { "name": "Microsoft Azure Fundamentals (AZ-900)", "issuer": "Microsoft" }
+    {
+      "name": "Certified Artificial Intelligence Professional (CAIP)"
+    },
+    {
+      "name": "Certified Project Director (CPD)"
+    },
+    {
+      "name": "Six Sigma Black Belt"
+    },
+    {
+      "name": "Professional Scrum Product Owner II",
+      "issuer": "Scrum.org"
+    },
+    {
+      "name": "Professional Scrum Master II",
+      "issuer": "Scrum.org"
+    },
+    {
+      "name": "AWS Certified Cloud Practitioner",
+      "issuer": "Amazon Web Services"
+    },
+    {
+      "name": "Microsoft Azure Fundamentals (AZ-900)",
+      "issuer": "Microsoft"
+    }
   ],
-
   "education": [
-    { "school": "University of the People", "degree": "M.S.", "field": "Information Technology", "year": "2025" },
-    { "school": "Northeastern University", "degree": "B.S.", "field": "Business Administration and Management", "year": "2014" }
+    {
+      "school": "University of the People",
+      "degree": "M.S.",
+      "field": "Information Technology",
+      "year": "2025"
+    },
+    {
+      "school": "Northeastern University",
+      "degree": "B.S.",
+      "field": "Business Administration and Management",
+      "year": "2014"
+    }
   ],
-
   "interests": [
-    { "title": "AI that can be audited", "text": "Agents with separated duties, scoped access and a record of why they acted." },
-    { "title": "Reliability as a habit", "text": "Owners, objectives and runbooks before heroics." },
-    { "title": "Boston", "text": "Where the traffic is as bad as my merge conflicts." }
+    {
+      "title": "AI that can be audited",
+      "text": "Agents with separated duties, scoped access and a record of why they acted."
+    },
+    {
+      "title": "Reliability as a habit",
+      "text": "Owners, objectives and runbooks before heroics."
+    },
+    {
+      "title": "Boston",
+      "text": "Where the traffic is as bad as my merge conflicts."
+    }
   ],
-
-  "articles": { "mediumHandle": "", "fallback": [] }
+  "articles": {
+    "mediumHandle": "",
+    "fallback": []
+  }
 }

@@ -75,6 +75,13 @@ export class AskService {
     const has = (...w: string[]) => w.some((x) => s.includes(x));
     const lines: string[] = [];
 
+    if (has('observab', 'monitor', 'datadog', 'telemetry', 'reliab', 'sre', 'incident', 'uptime')) {
+      lines.push('Observability and reliability:');
+      (p.projects ?? []).filter((x) => ['Observability', 'Reliability', 'Platform'].includes(x.kind ?? ''))
+        .forEach((x) => lines.push(`• ${x.name}: ${x.outcome ?? x.summary}`));
+      const tools = (p.skills ?? []).find((g) => g.group === 'Observability');
+      if (tools) lines.push(`• Tools: ${tools.items.join(', ')}`);
+    }
     if (has('built', 'project', 'work on', 'portfolio', 'quantum', 'platform', 'result', 'achiev', 'deliver', 'impact')) {
       lines.push('Projects:');
       (p.projects ?? []).slice(0, 5).forEach((x) => lines.push(`• ${x.name}: ${x.outcome ?? x.summary}`));
