@@ -1,0 +1,50 @@
+<div class="wrap page">
+  <header class="page-head" reveal>
+    <p class="eyebrow">Skills and AI</p>
+    <h2>What I bring, and how deep.</h2>
+    <p class="lede">AI capabilities first, because they are the ones people ask about. Then the rest of the toolkit.</p>
+  </header>
+
+  @if (ai().length) {
+    <section class="ai" reveal>
+      <h3 class="sect">AI capabilities</h3>
+      <div class="rows">
+        @for (s of ai(); track s.name) {
+          <div class="row">
+            <div class="name"><strong>{{ s.name }}</strong>@if (s.note) { <small>{{ s.note }}</small> }</div>
+            <div class="bar" role="img" [attr.aria-label]="s.level + ' of 5'"><i [style.width.%]="s.level * 20"></i></div>
+          </div>
+        }
+      </div>
+    </section>
+  }
+
+  <section reveal>
+    <div class="head">
+      <h3 class="sect">Toolkit</h3>
+      <input type="search" placeholder="Filter skills…" (input)="onInput($event)" [value]="q()" aria-label="Filter skills">
+    </div>
+    <div class="groups">
+      @for (g of groups(); track g.group) {
+        <div class="card"><p class="eyebrow">{{ g.group }}</p><ul class="tags">@for (i of g.items; track i) { <li>{{ i }}</li> }</ul></div>
+      } @empty { <p class="muted">No skill matches “{{ q() }}”.</p> }
+    </div>
+  </section>
+
+  @if (certs().length) {
+    <section reveal>
+      <h3 class="sect">Certifications</h3>
+      <div class="certs">
+        @for (c of certs(); track c.name) {
+          <div class="card cert">
+            <span class="badge" aria-hidden="true">✓</span>
+            <div>
+              <strong>@if (c.url) { <a [href]="c.url" target="_blank" rel="noopener">{{ c.name }}</a> } @else { {{ c.name }} }</strong>
+              <small class="muted">{{ join(c.issuer, c.year) }}</small>
+            </div>
+          </div>
+        }
+      </div>
+    </section>
+  }
+</div>

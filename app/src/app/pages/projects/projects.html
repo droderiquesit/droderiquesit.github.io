@@ -1,0 +1,28 @@
+<div class="wrap page">
+  <header class="page-head" reveal>
+    <p class="eyebrow">Projects</p>
+    <h2>Things that run.</h2>
+    <p class="lede">Each one is a system with a reason for existing and a way to prove what it did.</p>
+  </header>
+
+  @if (kinds().length > 2) {
+    <div class="filters" role="tablist" aria-label="Filter projects">
+      @for (k of kinds(); track k) {
+        <button type="button" class="chip" role="tab" [class.on]="filter() === k" [attr.aria-selected]="filter() === k" (click)="filter.set(k)">{{ k }}</button>
+      }
+    </div>
+  }
+
+  <div class="grid">
+    @for (x of list(); track x.name) {
+      <article class="card" [class.featured]="x.featured" reveal>
+        <p class="eyebrow">{{ x.kind }}</p>
+        <h3>{{ x.name }}</h3>
+        <p class="muted">{{ x.summary }}</p>
+        @if (x.facts?.length) { <ul class="facts">@for (f of x.facts; track f) { <li>{{ f }}</li> }</ul> }
+        @if (x.stack?.length) { <ul class="tags">@for (s of x.stack; track s) { <li>{{ s }}</li> }</ul> }
+        @if (x.url) { <a class="link" [href]="x.url" target="_blank" rel="noopener">Open →</a> }
+      </article>
+    } @empty { <p class="muted">Nothing in this category.</p> }
+  </div>
+</div>

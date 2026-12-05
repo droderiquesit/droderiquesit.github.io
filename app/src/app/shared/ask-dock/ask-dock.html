@@ -1,0 +1,44 @@
+@if (open()) {
+  <div class="scrim" (click)="close()" aria-hidden="true"></div>
+  <section class="dock" role="dialog" aria-modal="true" [attr.aria-label]="name()">
+    <header>
+      <div>
+        <strong>{{ name() }}</strong>
+        <small>{{ live() ? 'Powered by Claude · grounded in this profile' : 'Answers from the published profile' }}</small>
+      </div>
+      <button type="button" class="x" (click)="close()" aria-label="Close">×</button>
+    </header>
+
+    <div class="log" #log>
+      @if (!ask.turns().length) {
+        <p class="hello">Ask anything about David's experience, projects, AI work or availability.</p>
+        <div class="sugg">
+          @for (s of suggested(); track s) {
+            <button type="button" class="chip" (click)="send(s)">{{ s }}</button>
+          }
+        </div>
+      }
+      @for (t of ask.turns(); track $index) {
+        <div class="msg" [class.me]="t.role === 'user'">
+          <div class="bubble">{{ t.text || '…' }}</div>
+          @if (t.role === 'assistant' && t.text && t.source) {
+            <small class="src">{{ t.source === 'claude' ? 'Claude' : 'Profile lookup' }}</small>
+          }
+        </div>
+      }
+    </div>
+
+    <form class="compose" (submit)="$event.preventDefault(); send()">
+      <textarea #input rows="1" [ngModel]="draft()" (ngModelChange)="draft.set($event)" name="q" maxlength="600"
+        placeholder="Type a question…" (keydown)="onKey($event)" [disabled]="ask.busy()"></textarea>
+      <button type="submit" class="go" [disabled]="ask.busy() || !draft().trim()" aria-label="Send">
+        @if (ask.busy()) { <span class="dot"></span> } @else {
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 11l18-8-8 18-2-8z"/></svg>
+        }
+      </button>
+    </form>
+    @if (ask.turns().length) {
+      <button type="button" class="clear" (click)="ask.reset()">Clear conversation</button>
+    }
+  </section>
+}

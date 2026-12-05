@@ -1,0 +1,80 @@
+<section class="hero wrap">
+  <div class="copy" reveal>
+    <p class="eyebrow">{{ p().location }} · {{ p().headline }}</p>
+    <h1>I build systems that can <em class="gold">explain themselves</em>.</h1>
+    <p class="lede">{{ p().summary }}</p>
+    <div class="actions">
+      @if (links().linkedin) { <a class="btn primary" [href]="links().linkedin" target="_blank" rel="me noopener">Connect on LinkedIn</a> }
+      <a class="btn ghost" routerLink="/projects">See the work</a>
+    </div>
+  </div>
+  <figure class="photo" reveal>
+    <img src="avatar.jpg" width="800" height="800" alt="Portrait of {{ p().name }}" fetchpriority="high">
+    <figcaption>{{ p().name }}</figcaption>
+  </figure>
+</section>
+
+@if (p().highlights?.length) {
+  <section class="wrap stats" reveal aria-label="At a glance">
+    @for (h of p().highlights; track h.label) {
+      <div><strong [countUp]="h.value" [suffix]="h.suffix ?? ''">{{ h.value }}{{ h.suffix }}</strong><span>{{ h.label }}</span></div>
+    }
+  </section>
+}
+
+@if (featured(); as f) {
+  <section class="wrap feat" reveal>
+    <p class="eyebrow">Featured project</p>
+    <div class="feat-grid">
+      <div>
+        <h2>{{ f.name }}</h2>
+        <p class="muted">{{ f.summary }}</p>
+        <div class="row">
+          <a class="btn ghost" routerLink="/projects">All projects</a>
+          @if (f.url) { <a class="btn ghost" [href]="f.url" target="_blank" rel="noopener">Repository →</a> }
+        </div>
+      </div>
+      @if (f.stages?.length) {
+        <div class="loop" aria-hidden="true">
+          @for (s of f.stages; track s; let i = $index) { <span [style.animation-delay.ms]="i * 180">{{ s }}</span> }
+        </div>
+      }
+    </div>
+  </section>
+}
+
+@if (topAi().length) {
+  <section class="wrap ai" reveal>
+    <div class="head">
+      <div><p class="eyebrow">AI, in practice</p><h2>Not a slide deck. Running systems.</h2></div>
+      <a class="btn ghost" routerLink="/skills">Full skills matrix</a>
+    </div>
+    <div class="ai-grid">
+      @for (s of topAi(); track s.name) {
+        <div class="card">
+          <h3>{{ s.name }}</h3>
+          <div class="meter" role="img" [attr.aria-label]="s.level + ' of 5'">
+            @for (i of [1,2,3,4,5]; track i) { <i [class.on]="i <= s.level"></i> }
+          </div>
+          @if (s.note) { <p class="muted">{{ s.note }}</p> }
+        </div>
+      }
+    </div>
+  </section>
+}
+
+@if (p().principles?.length) {
+  <section class="wrap principles" reveal>
+    <p class="eyebrow">How I work</p>
+    <ol>
+      @for (x of p().principles; track x.title) {
+        <li><h3>{{ x.title }}</h3><p class="muted">{{ x.text }}</p></li>
+      }
+    </ol>
+  </section>
+}
+
+<section class="wrap cta" reveal>
+  <h2>Curious about something specific?</h2>
+  <p class="muted">Use <strong>Ask AI</strong> in the top bar for an instant answer, or go straight to <a routerLink="/contact">contact</a>.</p>
+</section>

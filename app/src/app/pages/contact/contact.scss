@@ -1,0 +1,10 @@
+.cta { text-align: center; padding: 2rem 0 3rem; }
+.cta h2 { font-size: clamp(2.4rem, 6vw, 3.8rem); font-weight: 300; margin-bottom: .8rem; }
+.center { margin: 0 auto 1.6rem; }
+.actions { display: flex; flex-wrap: wrap; gap: .7rem; justify-content: center; }
+.open { justify-content: center; margin-top: 1.4rem; }
+.interests .grid { display: grid; gap: 1.2rem 2rem; }
+.interests div { padding-left: 1rem; border-left: 2px solid var(--line-strong); }
+.interests h3 { font-size: 1.1rem; margin-bottom: .3rem; }
+.interests p { margin: 0; font-size: .93rem; }
+@media (min-width: 701px) { .interests .grid { grid-template-columns: 1fr 1fr; } }

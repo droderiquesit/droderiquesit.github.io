@@ -1,0 +1,59 @@
+<div class="wrap page">
+  <header class="page-head" reveal>
+    <p class="eyebrow">Experience</p>
+    <h2>Where the work happened.</h2>
+    <p class="lede">Tap a role to expand it.</p>
+  </header>
+
+  <div class="layout">
+    <ol class="timeline">
+      @for (j of p().experience ?? []; track j.company + j.title; let i = $index) {
+        <li reveal [class.open]="openIdx() === i">
+          <button type="button" class="head" (click)="toggle(i)" [attr.aria-expanded]="openIdx() === i">
+            <div>
+              <h3>{{ j.title }}</h3>
+              <p class="org">{{ j.company }}</p>
+              <p class="meta">{{ dates(j) }}@if (j.location) { · {{ j.location }}}</p>
+            </div>
+            <span class="chev" aria-hidden="true"></span>
+          </button>
+          <div class="body">
+            @if (j.summary) { <p class="muted">{{ j.summary }}</p> }
+            @if (j.bullets?.length) { <ul>@for (b of j.bullets; track b) { <li>{{ b }}</li> }</ul> }
+            @if (j.tags?.length) { <ul class="tags">@for (t of j.tags; track t) { <li>{{ t }}</li> }</ul> }
+          </div>
+        </li>
+      } @empty {
+        <li class="muted">No roles listed yet.</li>
+      }
+    </ol>
+
+    <aside class="side">
+      @if (p().education?.length) {
+        <div class="card" reveal>
+          <p class="eyebrow">Education</p>
+          @for (e of p().education; track e.school) {
+            <div class="row"><span>{{ e.school }}@if (e.degree || e.field) { <small>{{ join(e.degree, e.field) }}</small> }</span><span class="muted">{{ e.year }}</span></div>
+          }
+        </div>
+      }
+      @if (p().certifications?.length) {
+        <div class="card" reveal>
+          <p class="eyebrow">Certifications</p>
+          @for (c of p().certifications; track c.name) {
+            <div class="row">
+              <span>@if (c.url) { <a [href]="c.url" target="_blank" rel="noopener">{{ c.name }}</a> } @else { {{ c.name }} }@if (c.issuer) { <small>{{ c.issuer }}</small> }</span>
+              <span class="muted">{{ c.year }}</span>
+            </div>
+          }
+        </div>
+      }
+      @if (p().openTo?.length) {
+        <div class="card" reveal>
+          <p class="eyebrow">Open to</p>
+          <ul class="plain">@for (o of p().openTo; track o) { <li>{{ o }}</li> }</ul>
+        </div>
+      }
+    </aside>
+  </div>
+</div>

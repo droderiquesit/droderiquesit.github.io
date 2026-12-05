@@ -1,8 +1,10 @@
 {
   "name": "David Roderiques",
   "headline": "Head of Application Management Services · HarbourVest Partners",
+  "tagline": "I build systems that can explain themselves.",
   "location": "Greater Boston, MA",
-  "summary": "Technology leader running application management and site reliability for a global private-markets investment firm, and builder of reproducible, auditable AI and quantum research platforms in Rust on Google Cloud.",
+  "summary": "Technology leader running application management and site reliability for a global private-markets investment firm, and builder of reproducible, auditable AI and quantum research platforms in Rust on Google Cloud. I care about systems that can say why they did what they did.",
+  "openTo": ["Advisory and board conversations", "Speaking on AI governance and reliability", "Senior platform and AI leadership roles"],
 
   "links": {
     "linkedin": "https://www.linkedin.com/in/davidroderiques/",
@@ -13,17 +15,33 @@
     "resumePdf": ""
   },
 
-  "analytics": {
-    "goatcounter": ""
+  "analytics": { "goatcounter": "" },
+
+  "ai": {
+    "apiBase": "",
+    "assistantName": "Ask David's assistant",
+    "suggested": [
+      "What has David built?",
+      "What is his experience with AI?",
+      "Which certifications does he hold?",
+      "What roles is he open to?"
+    ]
   },
+
+  "highlights": [
+    { "value": 8,   "suffix": "",  "label": "stage decision loop, every step logged" },
+    { "value": 70,  "suffix": "+", "label": "Rust crates in one workspace" },
+    { "value": 300, "suffix": "+", "label": "architecture decision records" },
+    { "value": 0,   "suffix": "",  "label": "live orders. Paper trading, by construction" }
+  ],
 
   "actions": [
     { "label": "Connect on LinkedIn", "href": "https://www.linkedin.com/in/davidroderiques/", "primary": true },
     { "label": "Follow on GitHub", "href": "https://github.com/droderiquesit" },
-    { "label": "Read on Medium", "href": "", "requires": "medium" },
-    { "label": "Download résumé (PDF)", "href": "", "requires": "resumePdf" },
-    { "label": "Book a call", "href": "", "requires": "calendar" },
-    { "label": "Email me", "href": "", "requires": "email" }
+    { "label": "Read on Medium", "requires": "medium" },
+    { "label": "Download résumé (PDF)", "requires": "resumePdf" },
+    { "label": "Book a call", "requires": "calendar" },
+    { "label": "Email me", "requires": "email" }
   ],
 
   "experience": [
@@ -33,32 +51,104 @@
       "location": "Boston, MA",
       "start": "",
       "end": "Present",
+      "summary": "Application management and operational reliability for a global private-markets investment firm.",
       "bullets": [
-        "Lead application management and operational reliability for the firm's investment, finance and client platforms.",
-        "Helped stand up a newly formed site reliability engineering team, establishing on-call, observability and incident practice.",
+        "Lead application management for the firm's investment, finance and client platforms.",
+        "Helped stand up a newly formed site reliability engineering team: on-call, observability and incident practice.",
         "Drive DevOps and delivery automation across a regulated, multi-vendor application estate."
-      ]
+      ],
+      "tags": ["Leadership", "SRE", "DevOps", "Financial services"]
     }
+  ],
+
+  "projects": [
+    {
+      "name": "PEOS Quantum AI Platform",
+      "kind": "Open source · Rust",
+      "featured": true,
+      "summary": "A multi-regional AI and quantum research platform for investment decisions, built as a machine investment organisation rather than a trading bot. Eight stages run in one cycle; every event carries one correlation id, so any decision can be rebuilt from the log by a single key.",
+      "facts": [
+        "Two brains: a fast brain that may never call a language model, enforced at start-up, and a deep brain for research and simulation.",
+        "Paper trading by construction: Terraform, the composition roots and the type system each refuse a live ceiling independently.",
+        "A classical baseline every time a quantum path runs. Attribution is exact; confidence is arithmetic.",
+        "Seven regional cells that keep deciding inside their envelope when the centre is unreachable."
+      ],
+      "stack": ["Rust 2024", "Next.js", "Cloud Run", "Terraform", "Workload Identity", "Binary Authorization", "Argo CD"],
+      "url": "https://github.com/droderiquesit/quantum-ai-platform",
+      "stages": ["Sense", "Understand", "Discover", "Reason", "Simulate", "Decide", "Act", "Learn"]
+    },
+    {
+      "name": "Agent panel with separated duties",
+      "kind": "AI systems",
+      "summary": "A panel of research, risk and adversarial-review agents with budgets and role manifests. No agent may hold the permission to raise autonomy; whoever proposes cannot approve. Every numeric fact an agent emits is observed or computed, never invented.",
+      "stack": ["Claude API", "Tool use", "Role manifests", "Cost router"],
+      "url": "https://github.com/droderiquesit/quantum-ai-platform"
+    },
+    {
+      "name": "Supply-chain-governed delivery",
+      "kind": "Platform engineering",
+      "summary": "Dependency allow-lists argued in ADRs, signed and attested images, Binary Authorization, and a GitOps control plane. Nothing reaches production that cannot say where it came from.",
+      "stack": ["GitHub Actions", "Cosign", "SBOM", "Kargo", "Argo CD"],
+      "url": "https://github.com/droderiquesit/quantum-ai-platform"
+    },
+    {
+      "name": "Telemetry at the seam",
+      "kind": "Observability",
+      "summary": "Metrics recorded where a fact becomes known, with bounded label cardinality and a test per recording site. Health endpoints that report real readiness, not process liveness.",
+      "stack": ["Prometheus exposition", "Cloud Monitoring", "Rust"],
+      "url": "https://github.com/droderiquesit/quantum-ai-platform"
+    },
+    {
+      "name": "This site",
+      "kind": "Angular · Node",
+      "summary": "Angular front end on GitHub Pages with a Node service that lets visitors ask questions about this profile, answered by Claude from the same data that renders the page.",
+      "stack": ["Angular", "TypeScript", "Node.js", "Claude API"],
+      "url": "https://github.com/droderiquesit/droderiquesit.github.io"
+    }
+  ],
+
+  "aiSkills": [
+    { "name": "LLM application design", "level": 5, "note": "Prompting, tool use, structured outputs, streaming, evals" },
+    { "name": "Agent systems", "level": 5, "note": "Multi-agent panels, role manifests, budgets, separation of duties" },
+    { "name": "Claude API", "level": 5, "note": "Messages API, caching, adaptive thinking, fallbacks" },
+    { "name": "Retrieval and grounding", "level": 4, "note": "Grounded answers, citations, provenance of every number" },
+    { "name": "AI governance and safety", "level": 5, "note": "Kill switches, no self-escalation, auditable decision logs" },
+    { "name": "Model routing and cost control", "level": 4, "note": "Deterministic checks never routed to a model; rung selection with rationale" },
+    { "name": "Quantum optimisation", "level": 3, "note": "QAOA against a classical baseline, every time" },
+    { "name": "Python for AI", "level": 4, "note": "Certified 2025" }
+  ],
+
+  "skills": [
+    { "group": "Leadership", "items": ["Application management", "SRE and incident practice", "Vendor and platform governance", "Agile delivery", "Team building"] },
+    { "group": "Engineering", "items": ["Rust", "TypeScript", "Angular", "Next.js", "Node.js", "Python", "Event sourcing", "Terraform", "GitHub Actions"] },
+    { "group": "Cloud and security", "items": ["Google Cloud", "Cloud Run", "Workload Identity", "Binary Authorization", "Secret Manager", "Argo CD", "Zero-trust egress"] },
+    { "group": "Domain", "items": ["Private markets", "Risk controls", "Market microstructure", "Regulated change management"] }
+  ],
+
+  "certifications": [
+    { "name": "Scrum certification", "issuer": "", "year": "2024", "url": "" },
+    { "name": "AI and Python certification", "issuer": "", "year": "2025", "url": "" }
   ],
 
   "education": [
     { "school": "Northeastern University", "degree": "", "field": "", "year": "" }
   ],
 
-  "certifications": [
-    { "name": "Scrum certification", "issuer": "", "year": "2024" },
-    { "name": "AI and Python certification", "issuer": "", "year": "2025" }
+  "principles": [
+    { "title": "Say why", "text": "Every component, comment and commit names the failure it exists to stop." },
+    { "title": "Refuse rather than guess", "text": "Validate inputs; never silently correct them." },
+    { "title": "Fail closed", "text": "Every default is the restrictive one. Relaxing a control stops the process." },
+    { "title": "Make it structural", "text": "A guarantee the type system holds beats one a runtime check holds, which beats a comment." },
+    { "title": "Measure against a baseline", "text": "Novel methods run beside the classical baseline every time." },
+    { "title": "Evidence, not assertion", "text": "A check passed when its output was read, not when it was expected to pass." }
   ],
 
-  "skills": [
-    { "group": "Leadership", "items": ["Application management", "SRE & incident practice", "Vendor & platform governance", "Agile delivery"] },
-    { "group": "Engineering", "items": ["Rust", "TypeScript / Next.js", "Python", "Event sourcing", "Terraform", "GitHub Actions"] },
-    { "group": "Cloud & security", "items": ["Google Cloud", "Cloud Run", "Workload Identity", "Binary Authorization", "Secret Manager", "Argo CD"] },
-    { "group": "Research", "items": ["AI agent systems", "Quantum optimisation (QAOA)", "Risk controls", "Market microstructure"] }
+  "interests": [
+    { "title": "Agentic systems with accountability", "text": "Panels of agents with separated duties, budgets, and numbers that are observed or computed, never invented." },
+    { "title": "Quantum methods, honestly measured", "text": "QAOA and optimisation heuristics judged against the classical baseline they have to beat." },
+    { "title": "Safety as architecture", "text": "Kill switches that are asymmetric to trip, controls that cannot be escalated from inside, logs that cannot be rewritten." },
+    { "title": "Boston", "text": "Where the traffic is as bad as my merge conflicts." }
   ],
 
-  "articles": {
-    "mediumHandle": "",
-    "fallback": []
-  }
+  "articles": { "mediumHandle": "", "fallback": [] }
 }

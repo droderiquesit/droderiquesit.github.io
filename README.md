@@ -1,42 +1,65 @@
 # droderiquesit.github.io
 
-Personal resume and marketing site for David Roderiques. Plain HTML, CSS and
-one JavaScript file; no framework, no build step. GitHub Pages serves the
-`site` branch. Live: https://droderiquesit.github.io
+David Roderiques's profile site. Angular front end served by GitHub Pages from
+the `site` branch, a Node service that answers visitors' questions with Claude,
+and one JSON file that holds every fact on the page.
 
-## Edit your content
+Live: https://droderiquesit.github.io
 
-Almost everything lives in **`profile.json`**. Commit a change to `site` and
-Pages redeploys in about a minute.
+```
+app/      Angular 22 source. `npm run build:publish` builds and copies the output to the repo root.
+server/   Node 22 service for the "Ask AI" panel. See server/README.md.
+/         The published build. Do not edit by hand; it is overwritten on every publish.
+```
 
-| Field | What it drives |
+## Edit the content
+
+Everything a visitor reads is in **`app/public/profile.json`**: headline,
+summary, experience, projects, AI skills, toolkit, certifications, education,
+principles, interests, action buttons, links. Edit it, then publish:
+
+```
+cd app
+npm install          # first time only
+npm run build:publish
+cd ..
+git add -A && git commit -m "Update profile" && git push origin site
+```
+
+Pages redeploys within about a minute. Sections with empty lists hide
+themselves, and an action button appears only when its link is filled.
+
+| Field | Drives |
 |---|---|
-| `headline`, `location` | The line above the hero headline |
-| `links.linkedin`, `links.github` | Hero buttons |
-| `links.medium` + `articles.mediumHandle` | Shows the Writing slider, fed live from your Medium RSS |
-| `links.resumePdf` | Enables the "Download résumé" action (upload the PDF to this repo, e.g. `resume.pdf`) |
-| `links.calendar`, `links.email` | Enable "Book a call" and "Email me" (use `mailto:you@example.com`) |
-| `actions` | The buttons in the "Let's talk" section, in order. Entries whose link is empty are hidden |
-| `experience`, `education`, `certifications`, `skills` | The Experience section. Empty lists hide themselves |
-| `articles.fallback` | Articles shown if the Medium feed cannot be reached: `{ "title", "url", "date", "summary", "image" }` |
-| `analytics.goatcounter` | Your GoatCounter site code; empty means no analytics script is loaded |
+| `links.*` | Hero and footer links, and the Contact buttons through `actions[].requires` |
+| `ai.apiBase` | URL of the deployed server. Empty means the assistant answers from the profile locally |
+| `ai.suggested` | Starter questions shown in the assistant |
+| `analytics.goatcounter` | GoatCounter site code. Empty means no analytics script is loaded |
+| `articles.mediumHandle`, `links.medium` | The Writing page, fed live from Medium's RSS |
+| `highlights` | The four animated figures on the home page |
 
-Static copy (hero headline, About, Strategy, Projects, Interests) is in
-`index.html`. Colours and type are tokens at the top of `style.css`.
+## The AI assistant
+
+Two modes, chosen at runtime:
+
+- **Claude** when `ai.apiBase` points at the deployed `server/`. Answers stream
+  in and are grounded in `profile.json`; the service holds the API key.
+- **Profile lookup** otherwise, or when the service fails. A deterministic
+  search over the same JSON, labelled as such in the panel.
+
+Deploying the server is one `gcloud run deploy` command; see `server/README.md`.
 
 ## Visitor analytics
 
-1. Create a free account at https://www.goatcounter.com (personal use is free).
-2. Choose a site code, for example `droderiques`. Your dashboard is then `https://droderiques.goatcounter.com`.
-3. Put that code in `profile.json` under `analytics.goatcounter` and commit.
+GoatCounter: free for personal use, no cookies, no consent banner. It shows
+page views per route, referrers, countries, browsers and screen sizes, plus two
+events this site sends: `ask-open` and `ask-question`. It does not identify
+individual visitors. Nothing on a static site can.
 
-GoatCounter shows page views, referrers, countries, browsers, screen sizes and
-visit paths, without cookies and without a consent banner. It does not and
-cannot name individual visitors; nothing on a static site can.
+1. Sign up at https://www.goatcounter.com and pick a site code.
+2. Put it in `profile.json` under `analytics.goatcounter`, publish.
 
-## Medium articles
+## Photo
 
-Set `articles.mediumHandle` to your handle without the `@`, and `links.medium`
-to the profile URL. The feed is read from `https://medium.com/feed/@handle`
-through rss2json because Medium sends no CORS headers. If that service is
-down, `articles.fallback` is shown instead.
+`app/public/avatar.jpg` is the headshot, upscaled to 800 px and sharpened.
+`avatar-original.jpg` is the untouched source. Replace either and publish.

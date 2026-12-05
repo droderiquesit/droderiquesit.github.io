@@ -1,0 +1,26 @@
+<div class="wrap page">
+  <section class="cta" reveal>
+    <p class="eyebrow">Contact</p>
+    <h2>Let’s talk.</h2>
+    <p class="lede center">Research platforms, reliability at scale, agentic infrastructure, or how to make a system prove what it did.</p>
+    <div class="actions">
+      @for (a of actions(); track a.label) {
+        <a class="btn" [class.primary]="a.primary" [class.ghost]="!a.primary" [href]="a.href" [attr.target]="a.href.startsWith('mailto:') ? null : '_blank'" rel="me noopener">{{ a.label }}</a>
+      }
+    </div>
+    @if (p().openTo?.length) {
+      <ul class="tags open">@for (o of p().openTo; track o) { <li>{{ o }}</li> }</ul>
+    }
+  </section>
+
+  @if (interests().length) {
+    <section class="interests" reveal>
+      <p class="eyebrow">Beyond the job title</p>
+      <div class="grid">
+        @for (x of interests(); track x.title) {
+          <div><h3>{{ x.title }}</h3><p class="muted">{{ x.text }}</p></div>
+        }
+      </div>
+    </section>
+  }
+</div>

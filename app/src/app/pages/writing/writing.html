@@ -1,0 +1,34 @@
+<div class="wrap page">
+  <header class="page-head" reveal>
+    <p class="eyebrow">Writing</p>
+    <h2>Notes from the work.</h2>
+    @if (mediumUrl()) { <p class="lede">Articles on <a [href]="mediumUrl()" target="_blank" rel="me noopener">Medium</a>.</p> }
+  </header>
+
+  @switch (state()) {
+    @case ('loading') { <p class="muted">Loading articles…</p> }
+    @case ('none') {
+      <div class="card empty" reveal>
+        <h3>Articles coming soon.</h3>
+        <p class="muted">Until then, the <a href="https://github.com/droderiquesit" target="_blank" rel="noopener">GitHub repositories</a> carry the writing: every decision is an architecture record.</p>
+      </div>
+    }
+    @default {
+      <div class="slide-nav">
+        <button type="button" class="chip" (click)="scroll(-1)" aria-label="Previous">←</button>
+        <button type="button" class="chip" (click)="scroll(1)" aria-label="Next">→</button>
+      </div>
+      <div class="slider" tabindex="0" aria-label="Articles">
+        @for (a of items(); track a.url) {
+          <a class="card art" [href]="a.url" target="_blank" rel="noopener">
+            @if (a.image) { <img [src]="a.image" alt="" loading="lazy"> } @else { <div class="thumb"></div> }
+            <h3>{{ a.title }}</h3>
+            @if (a.summary) { <p class="muted">{{ a.summary }}</p> }
+            @if (a.date) { <time [attr.datetime]="a.date">{{ a.date }}</time> }
+          </a>
+        }
+      </div>
+      @if (state() === 'fallback' && handle()) { <p class="muted small">Live feed unavailable; showing the saved list.</p> }
+    }
+  }
+</div>

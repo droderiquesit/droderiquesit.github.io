@@ -1,0 +1,51 @@
+.hero { display: grid; gap: 2rem; align-items: center; padding: 2.5rem 1.25rem 2rem; }
+.photo { margin: 0; justify-self: center; position: relative; order: -1; }
+.photo img { width: min(240px, 64vw); height: auto; aspect-ratio: 1; object-fit: cover; display: block; border-radius: 50% 50% 50% 50% / 55% 55% 45% 45%; box-shadow: var(--shadow), 0 0 0 1px var(--line); }
+.photo::before { content: ""; position: absolute; inset: -12px; border-radius: 50% 50% 50% 50% / 55% 55% 45% 45%; border: 1px solid var(--accent); opacity: .5; transform: rotate(-6deg); }
+.photo figcaption { position: absolute; left: 50%; bottom: -.9rem; transform: translateX(-50%); white-space: nowrap; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: .4rem .9rem; font-family: var(--serif); font-size: .9rem; }
+.actions { display: flex; gap: .75rem; flex-wrap: wrap; margin-top: 1.6rem; }
+@media (min-width: 861px) {
+  .hero { grid-template-columns: 1.3fr 1fr; min-height: calc(100vh - var(--nav-h)); padding: 3rem 1.25rem; }
+  .photo { order: 0; }
+  .photo img { width: min(400px, 36vw); }
+}
+
+.stats { display: grid; grid-template-columns: 1fr 1fr; gap: 1px; background: var(--line); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden; margin-bottom: 4rem; }
+.stats div { background: var(--bg-2); padding: 1.3rem 1.1rem; display: flex; flex-direction: column; gap: .2rem; }
+.stats strong { font-family: var(--serif); font-size: 2.2rem; font-weight: 300; color: var(--accent); line-height: 1; }
+.stats span { color: var(--muted); font-size: .85rem; }
+@media (min-width: 761px) { .stats { grid-template-columns: repeat(4, 1fr); } }
+
+.feat { margin-bottom: 4rem; }
+.feat-grid { display: grid; gap: 2rem; background: linear-gradient(135deg, var(--panel), var(--bg-2)); border: 1px solid var(--line); border-radius: calc(var(--radius) + 6px); padding: 1.8rem; }
+.feat h2 { margin-bottom: .8rem; }
+.row { display: flex; gap: .7rem; flex-wrap: wrap; }
+.loop { display: grid; grid-template-columns: 1fr 1fr; gap: .55rem; align-self: center; }
+.loop span { border: 1px solid var(--line); border-radius: 12px; padding: .8rem .6rem; font-family: var(--serif); text-align: center; background: var(--bg); position: relative; overflow: hidden; animation: glow 3.2s ease-in-out infinite; }
+@keyframes glow { 0%, 20%, 100% { border-color: var(--line); } 8% { border-color: var(--accent); box-shadow: 0 0 0 1px var(--accent) inset; } }
+@media (min-width: 861px) { .feat-grid { grid-template-columns: 1.4fr 1fr; padding: 2.6rem; } }
+
+.ai { margin-bottom: 4rem; }
+.head { display: flex; justify-content: space-between; align-items: flex-end; gap: 1rem; margin-bottom: 1.4rem; flex-wrap: wrap; }
+.ai-grid { display: grid; gap: 1rem; }
+.ai-grid h3 { font-size: 1.15rem; margin-bottom: .5rem; }
+.ai-grid p { margin: .6rem 0 0; font-size: .9rem; }
+.meter { display: flex; gap: .3rem; }
+.meter i { width: 22px; height: 6px; border-radius: 3px; background: var(--line-strong); }
+.meter i.on { background: linear-gradient(90deg, var(--accent), var(--accent-2)); }
+@media (min-width: 601px) { .ai-grid { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 961px) { .ai-grid { grid-template-columns: repeat(4, 1fr); } }
+
+.principles { margin-bottom: 4rem; }
+.principles ol { list-style: none; counter-reset: p; padding: 0; margin: 0; display: grid; gap: 1rem; }
+.principles li { counter-increment: p; position: relative; background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); padding: 1.6rem 1.4rem 1.2rem; }
+.principles li::before { content: counter(p, decimal-leading-zero); position: absolute; top: .9rem; right: 1.1rem; font-family: var(--serif); font-size: 1.4rem; color: var(--accent); opacity: .55; }
+.principles h3 { font-size: 1.15rem; margin-bottom: .4rem; }
+.principles p { margin: 0; font-size: .92rem; }
+@media (min-width: 601px) { .principles ol { grid-template-columns: 1fr 1fr; } }
+@media (min-width: 961px) { .principles ol { grid-template-columns: repeat(3, 1fr); } }
+
+.cta { text-align: center; padding: 2rem 1.25rem 3rem; }
+.cta h2 { font-weight: 300; margin-bottom: .6rem; }
+
+.copy .lede { margin-top: 1rem; }
