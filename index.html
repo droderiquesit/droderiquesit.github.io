@@ -15,6 +15,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,500;1,9..144,300&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <script type="application/ld+json">
+  {"@context":"https://schema.org","@type":"Person","name":"David Roderiques","url":"https://droderiquesit.github.io/","image":"https://droderiquesit.github.io/avatar.jpg","address":{"@type":"PostalAddress","addressLocality":"Boston","addressRegion":"MA"},"sameAs":["https://www.linkedin.com/in/davidroderiques/","https://github.com/droderiquesit"]}
+  </script>
 </head>
 <body>
 <a class="skip" href="#about">Skip to content</a>
@@ -23,10 +26,12 @@
   <a class="brand" href="#top">DR<span>.</span></a>
   <nav aria-label="Sections">
     <a href="#about">About</a>
+    <a href="#experience">Experience</a>
     <a href="#strategy">Strategy</a>
     <a href="#projects">Projects</a>
+    <a href="#writing">Writing</a>
     <a href="#interests">Interests</a>
-    <a class="nav-cta" href="https://www.linkedin.com/in/droderiques/" rel="me noopener" target="_blank">Connect</a>
+    <a class="nav-cta" href="https://www.linkedin.com/in/davidroderiques/" rel="me noopener" target="_blank">Connect</a>
   </nav>
 </header>
 
@@ -35,7 +40,7 @@
   <!-- HERO -->
   <section class="hero">
     <div class="hero-copy reveal">
-      <p class="eyebrow">Boston, MA · Engineer &amp; systems builder</p>
+      <p class="eyebrow" data-bind="eyebrow">Greater Boston, MA · Head of Application Management Services · HarbourVest Partners</p>
       <h1>I build systems that can <em>explain themselves</em>.</h1>
       <p class="lede">
         Reproducible, auditable platforms where every decision is traceable to its
@@ -43,7 +48,7 @@
         AI agents and quantum methods where they earn their place.
       </p>
       <div class="actions">
-        <a class="btn primary" href="https://www.linkedin.com/in/droderiques/" rel="me noopener" target="_blank">
+        <a class="btn primary" href="https://www.linkedin.com/in/davidroderiques/" rel="me noopener" target="_blank">
           <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.85-3.04-1.86 0-2.14 1.45-2.14 2.94v5.67H9.34V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.07 2.07 0 1 1 0-4.13 2.07 2.07 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/></svg>
           LinkedIn
         </a>
@@ -95,9 +100,23 @@
     </div>
   </section>
 
+  <!-- EXPERIENCE (rendered from profile.json) -->
+  <section id="experience">
+    <h2 class="reveal"><span class="num">02</span>Experience</h2>
+    <div class="resume">
+      <div class="timeline reveal" data-render="experience"></div>
+      <aside class="resume-side reveal">
+        <div data-render="education"></div>
+        <div data-render="certifications"></div>
+        <div data-render="skills"></div>
+      </aside>
+    </div>
+    <noscript><p class="muted">Experience, education and skills load from <a href="profile.json">profile.json</a>. Enable JavaScript or open that file directly.</p></noscript>
+  </section>
+
   <!-- STRATEGY -->
   <section id="strategy">
-    <h2 class="reveal"><span class="num">02</span>Strategy</h2>
+    <h2 class="reveal"><span class="num">03</span>Strategy</h2>
     <p class="section-lede reveal">Six operating principles. Each one names a failure it prevents.</p>
     <ol class="principles">
       <li class="reveal">
@@ -129,7 +148,7 @@
 
   <!-- PROJECTS -->
   <section id="projects">
-    <h2 class="reveal"><span class="num">03</span>Projects</h2>
+    <h2 class="reveal"><span class="num">04</span>Projects</h2>
 
     <article class="featured reveal">
       <div class="featured-body">
@@ -179,9 +198,23 @@
     </div>
   </section>
 
+  <!-- WRITING (Medium slider, rendered from profile.json) -->
+  <section id="writing" hidden>
+    <div class="section-head">
+      <h2 class="reveal"><span class="num">05</span>Writing</h2>
+      <div class="slider-nav">
+        <button type="button" class="slide-btn" data-slide="-1" aria-label="Previous articles">←</button>
+        <button type="button" class="slide-btn" data-slide="1" aria-label="Next articles">→</button>
+      </div>
+    </div>
+    <p class="section-lede reveal" data-bind="writingLede">Latest articles on Medium.</p>
+    <div class="slider reveal" data-render="articles" tabindex="0" aria-label="Articles"></div>
+    <p class="muted" data-render="articles-status"></p>
+  </section>
+
   <!-- INTERESTS -->
   <section id="interests" class="split">
-    <h2 class="reveal"><span class="num">04</span>Interests</h2>
+    <h2 class="reveal"><span class="num">06</span>Interests</h2>
     <div class="interests reveal">
       <div>
         <h3>Agentic systems with accountability</h3>
@@ -213,9 +246,9 @@
   <!-- CONTACT -->
   <section id="contact" class="cta reveal">
     <h2>Let’s talk.</h2>
-    <p>Research platforms, agentic infrastructure, or how to make a system prove what it did. LinkedIn is the fastest way to reach me.</p>
-    <div class="actions">
-      <a class="btn primary" href="https://www.linkedin.com/in/droderiques/" rel="me noopener" target="_blank">Message me on LinkedIn</a>
+    <p>Research platforms, reliability at scale, agentic infrastructure, or how to make a system prove what it did.</p>
+    <div class="actions" data-render="actions">
+      <a class="btn primary" href="https://www.linkedin.com/in/davidroderiques/" rel="me noopener" target="_blank">Connect on LinkedIn</a>
       <a class="btn ghost" href="https://github.com/droderiquesit" rel="me noopener" target="_blank">Follow on GitHub</a>
     </div>
   </section>

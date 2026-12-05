@@ -216,3 +216,57 @@ footer {
   .reveal { opacity: 1; transform: none; transition: none; }
   html { scroll-behavior: auto; }
 }
+
+/* ---------- experience / resume ---------- */
+.muted { color: var(--muted); font-size: .9rem; }
+.resume { display: grid; grid-template-columns: 1.6fr 1fr; gap: 3rem; align-items: start; }
+.timeline { position: relative; padding-left: 1.6rem; }
+.timeline::before { content: ""; position: absolute; left: .3rem; top: .4rem; bottom: .4rem; width: 1px; background: var(--line); }
+.job { position: relative; padding-bottom: 2.2rem; }
+.job::before {
+  content: ""; position: absolute; left: -1.6rem; top: .55rem; width: 9px; height: 9px; border-radius: 50%;
+  background: var(--accent); box-shadow: 0 0 0 4px var(--bg); margin-left: .05rem;
+}
+.job h3 { font-size: 1.3rem; }
+.job .org { color: var(--text); font-weight: 600; font-family: var(--sans); font-size: 1rem; margin: .15rem 0 0; }
+.job .meta { color: var(--muted); font-size: .85rem; letter-spacing: .04em; margin: .2rem 0 .8rem; }
+.job ul { margin: 0; padding-left: 1.1rem; color: var(--muted); }
+.job li { margin-bottom: .4rem; }
+.resume-side h3 { font-size: .8rem; letter-spacing: .18em; text-transform: uppercase; color: var(--accent); font-family: var(--sans); font-weight: 600; margin: 0 0 .8rem; }
+.resume-side > div { margin-bottom: 2rem; }
+.resume-side .row { display: flex; justify-content: space-between; gap: 1rem; padding: .6rem 0; border-bottom: 1px solid var(--line); font-size: .95rem; }
+.resume-side .row span:last-child { color: var(--muted); white-space: nowrap; }
+.resume-side .row small { display: block; color: var(--muted); }
+.skillgroup { margin-bottom: 1rem; }
+.skillgroup strong { display: block; font-size: .85rem; margin-bottom: .4rem; }
+@media (max-width: 860px) { .resume { grid-template-columns: 1fr; gap: 2rem; } }
+
+/* ---------- writing slider ---------- */
+.section-head { display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+.slider-nav { display: flex; gap: .5rem; }
+.slide-btn {
+  width: 2.6rem; height: 2.6rem; border-radius: 50%; border: 1px solid var(--line);
+  background: var(--panel); color: var(--text); cursor: pointer; font-size: 1.1rem;
+  transition: background .2s, border-color .2s;
+}
+.slide-btn:hover { border-color: var(--accent); }
+.slide-btn:disabled { opacity: .35; cursor: default; }
+.slider {
+  display: grid; grid-auto-flow: column; grid-auto-columns: minmax(280px, 1fr);
+  gap: 1.2rem; overflow-x: auto; scroll-snap-type: x mandatory; padding: .2rem .2rem 1rem;
+  scrollbar-width: thin; outline: none;
+}
+.slider:focus-visible { box-shadow: 0 0 0 2px var(--accent); border-radius: var(--radius); }
+.slider > a {
+  scroll-snap-align: start; text-decoration: none; display: flex; flex-direction: column;
+  background: var(--panel); border: 1px solid var(--line); border-radius: var(--radius); overflow: hidden;
+  transition: transform .25s ease, border-color .25s; min-height: 100%;
+}
+.slider > a:hover { transform: translateY(-4px); border-color: var(--accent); }
+.slider img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; background: var(--bg); }
+.slider .thumb-fallback { aspect-ratio: 16/9; background: linear-gradient(135deg, rgba(214,180,106,.25), rgba(95,211,199,.2)); }
+.slider .body { padding: 1.2rem 1.3rem 1.4rem; display: flex; flex-direction: column; flex: 1; }
+.slider h3 { font-size: 1.15rem; margin-bottom: .5rem; }
+.slider p { color: var(--muted); font-size: .9rem; margin: 0 0 1rem; display: -webkit-box; -webkit-line-clamp: 3; -webkit-box-orient: vertical; overflow: hidden; }
+.slider time { margin-top: auto; font-size: .78rem; letter-spacing: .08em; text-transform: uppercase; color: var(--accent-2); }
+@media (max-width: 600px) { .slider { grid-auto-columns: 85%; } }

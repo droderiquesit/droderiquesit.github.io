@@ -1,0 +1,64 @@
+{
+  "name": "David Roderiques",
+  "headline": "Head of Application Management Services · HarbourVest Partners",
+  "location": "Greater Boston, MA",
+  "summary": "Technology leader running application management and site reliability for a global private-markets investment firm, and builder of reproducible, auditable AI and quantum research platforms in Rust on Google Cloud.",
+
+  "links": {
+    "linkedin": "https://www.linkedin.com/in/davidroderiques/",
+    "github": "https://github.com/droderiquesit",
+    "medium": "",
+    "email": "",
+    "calendar": "",
+    "resumePdf": ""
+  },
+
+  "analytics": {
+    "goatcounter": ""
+  },
+
+  "actions": [
+    { "label": "Connect on LinkedIn", "href": "https://www.linkedin.com/in/davidroderiques/", "primary": true },
+    { "label": "Follow on GitHub", "href": "https://github.com/droderiquesit" },
+    { "label": "Read on Medium", "href": "", "requires": "medium" },
+    { "label": "Download résumé (PDF)", "href": "", "requires": "resumePdf" },
+    { "label": "Book a call", "href": "", "requires": "calendar" },
+    { "label": "Email me", "href": "", "requires": "email" }
+  ],
+
+  "experience": [
+    {
+      "company": "HarbourVest Partners",
+      "title": "Head of Application Management Services",
+      "location": "Boston, MA",
+      "start": "",
+      "end": "Present",
+      "bullets": [
+        "Lead application management and operational reliability for the firm's investment, finance and client platforms.",
+        "Helped stand up a newly formed site reliability engineering team, establishing on-call, observability and incident practice.",
+        "Drive DevOps and delivery automation across a regulated, multi-vendor application estate."
+      ]
+    }
+  ],
+
+  "education": [
+    { "school": "Northeastern University", "degree": "", "field": "", "year": "" }
+  ],
+
+  "certifications": [
+    { "name": "Scrum certification", "issuer": "", "year": "2024" },
+    { "name": "AI and Python certification", "issuer": "", "year": "2025" }
+  ],
+
+  "skills": [
+    { "group": "Leadership", "items": ["Application management", "SRE & incident practice", "Vendor & platform governance", "Agile delivery"] },
+    { "group": "Engineering", "items": ["Rust", "TypeScript / Next.js", "Python", "Event sourcing", "Terraform", "GitHub Actions"] },
+    { "group": "Cloud & security", "items": ["Google Cloud", "Cloud Run", "Workload Identity", "Binary Authorization", "Secret Manager", "Argo CD"] },
+    { "group": "Research", "items": ["AI agent systems", "Quantum optimisation (QAOA)", "Risk controls", "Market microstructure"] }
+  ],
+
+  "articles": {
+    "mediumHandle": "",
+    "fallback": []
+  }
+}
