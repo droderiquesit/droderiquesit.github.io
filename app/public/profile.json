@@ -410,13 +410,23 @@
         "title": "Building a High-Performing Engineering Team: It’s Not About Hiring Superstars",
         "url": "https://medium.com/@davidroderiques.capm/building-a-high-performing-engineering-team-its-not-about-hiring-superstars-112b9ca1e544",
         "date": "2026-09-28",
-        "summary": "Every engineering leader wants a high-performing team. The usual conversation starts with talent. Hire better engineers. Find stronger architects. Recruit senior people. Add another…"
+        "summary": "Every engineering leader wants a high-performing team. The usual conversation starts with talent. Hire better engineers. Find stronger architects. Recruit senior people. Add another…",
+        "tags": [
+          "leadership",
+          "software-engineering",
+          "motivation",
+          "personal-growth",
+          "technology"
+        ]
       },
       {
         "title": "The 10 Claude Code Plugins I’d Install First in 2026",
         "url": "https://medium.com/@davidroderiques.capm/the-10-claude-code-plugins-id-install-first-in-2026-cca947f4a3ec",
         "date": "2026-09-25",
-        "summary": "Claude Code is becoming less like an AI coding assistant and more like an engineering platform. These are the plugins I’d use to build the stack around it. For a while, the conversation…"
+        "summary": "Claude Code is becoming less like an AI coding assistant and more like an engineering platform. These are the plugins I’d use to build the stack around it. For a while, the conversation…",
+        "tags": [
+          "ai"
+        ]
       },
       {
         "title": "Designing a Global Open-Source Platform Without Building a Monster",
@@ -429,8 +439,13 @@
         "title": "AI Is Writing More Code. Are Our Engineering Teams Delivering Better Results?",
         "url": "https://medium.com/@davidroderiques.capm/ai-is-writing-more-code-are-our-engineering-teams-delivering-better-results-cae2bf58e4d1",
         "date": "2026-09-20",
-        "summary": "Okay, first article. I wanted to start with something I’ve been thinking about as an engineering leader: how do we know AI is actually helping our teams? We can count prompts, accepted…"
+        "summary": "Okay, first article. I wanted to start with something I’ve been thinking about as an engineering leader: how do we know AI is actually helping our teams? We can count prompts, accepted…",
+        "tags": [
+          "ai",
+          "technology"
+        ]
       }
-    ]
+    ],
+    "covers": {}
   }
 }

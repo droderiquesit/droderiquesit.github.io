@@ -21,7 +21,18 @@
       <div class="slider" tabindex="0" aria-label="Articles">
         @for (a of items(); track a.url) {
           <a class="card art" [href]="a.url" target="_blank" rel="noopener">
-            @if (a.image) { <img [src]="a.image" alt="" loading="lazy"> } @else { <div class="thumb"></div> }
+            @if (a.image) { <img [src]="a.image" alt="" loading="lazy"> } @else {
+              @let t = topic(a);
+              <div class="cover" [attr.data-tone]="t.tone" aria-hidden="true">
+                <svg class="grid" viewBox="0 0 320 180" preserveAspectRatio="none">
+                  <defs><pattern [attr.id]="'dots-' + $index" width="16" height="16" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1.1" /></pattern></defs>
+                  <rect width="320" height="180" [attr.fill]="'url(#dots-' + $index + ')'" />
+                  <polyline class="trace" [attr.points]="trace(a)" />
+                </svg>
+                <span class="topic">{{ t.label }}</span>
+                <img class="mark" src="logo.svg" alt="" width="34" height="34">
+              </div>
+            }
             <h3>{{ a.title }}</h3>
             @if (a.summary) { <p class="muted">{{ a.summary }}</p> }
             @if (a.date) { <time [attr.datetime]="a.date">{{ when(a.date) }}</time> }

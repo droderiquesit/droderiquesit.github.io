@@ -36,6 +36,7 @@ themselves, and an action button appears only when its link is filled.
 | `ai.suggested` | Starter questions shown in the assistant |
 | `analytics.goatcounter` | GoatCounter site code. Empty means no analytics script is loaded |
 | `articles.mediumHandle`, `links.medium` | The Writing page, fed live from Medium's RSS |
+| `articles.covers` | Your own picture for an article: `{"<article URL>": "covers/name.jpg"}`, file in `app/public/covers/`. Articles with no picture on Medium or here get a generated cover by topic |
 | `highlights` | The four animated figures on the home page (`prefix`, `value`, `suffix`) |
 | `about` | The About paragraphs on the home page; the first is set large |
 | `projects[].outcome` | One line saying what changed, shown in bold on each project |

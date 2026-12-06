@@ -10,7 +10,7 @@ export interface SkillGroup { group: string; items: string[] }
 export interface Certification { name: string; issuer?: string; year?: string; url?: string }
 export interface Education { school: string; degree?: string; field?: string; year?: string }
 export interface Principle { title: string; text: string }
-export interface Article { title: string; url: string; date?: string; summary?: string; image?: string }
+export interface Article { title: string; url: string; date?: string; summary?: string; image?: string; tags?: string[] }
 
 export interface Profile {
   name: string;
@@ -33,5 +33,5 @@ export interface Profile {
   education?: Education[];
   principles?: Principle[];
   interests?: Principle[];
-  articles?: { mediumHandle?: string; fallback?: Article[] };
+  articles?: { mediumHandle?: string; fallback?: Article[]; covers?: Record<string, string> };
 }
