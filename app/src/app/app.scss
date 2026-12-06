@@ -4,8 +4,11 @@
 
 .top { position: sticky; top: 0; z-index: 20; backdrop-filter: blur(14px); -webkit-backdrop-filter: blur(14px); background: color-mix(in srgb, var(--bg) 78%, transparent); border-bottom: 1px solid var(--line); }
 .bar { height: var(--nav-h); display: flex; align-items: center; justify-content: space-between; gap: 1rem; }
-.brand { font-family: var(--serif); font-size: 1.45rem; text-decoration: none; font-weight: 500; }
-.brand span { color: var(--accent); }
+.brand { display: inline-flex; align-items: center; gap: .65rem; text-decoration: none; color: var(--text); }
+.brand svg { width: 36px; height: 36px; flex: none; border-radius: 10px; box-shadow: 0 4px 14px rgba(214,180,106,.22); transition: transform .25s; }
+.brand:hover svg { transform: rotate(-4deg) scale(1.04); }
+.brand .name { font-family: var(--serif); font-size: 1.12rem; font-weight: 500; letter-spacing: .01em; white-space: nowrap; }
+@media (max-width: 380px) { .brand .name { display: none; } }
 .desk { display: none; gap: 1.6rem; font-size: .92rem; }
 .desk a { text-decoration: none; color: var(--muted); padding: .35rem 0; border-bottom: 2px solid transparent; transition: color .2s, border-color .2s; }
 .desk a:hover { color: var(--text); }
@@ -36,3 +39,10 @@ main:focus { outline: none; }
 .fab { position: fixed; right: 1rem; bottom: calc(var(--tab-h) + env(safe-area-inset-bottom) + 1rem); z-index: 21; width: 56px; height: 56px; border-radius: 50%; border: 0; background: var(--accent); color: var(--accent-ink); box-shadow: 0 14px 30px rgba(0,0,0,.35); cursor: pointer; display: grid; place-items: center; }
 .fab svg { width: 24px; height: 24px; fill: currentColor; }
 @media (min-width: 861px) { .fab { display: none; } }
+.ask-btn { white-space: nowrap; }
+@media (max-width: 430px) {
+  .brand { gap: .5rem; }
+  .brand svg { width: 32px; height: 32px; border-radius: 9px; }
+  .brand .name { font-size: 1rem; }
+  .ask-btn { padding: .5rem .8rem; }
+}

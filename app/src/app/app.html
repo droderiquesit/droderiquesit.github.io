@@ -2,7 +2,7 @@
 
 <header class="top">
   <div class="wrap bar">
-    <a routerLink="/" class="brand" aria-label="Home">DR<span>.</span></a>
+    <a routerLink="/" class="brand" aria-label="David Roderiques, home"><svg viewBox="0 0 48 48" aria-hidden="true"><defs><linearGradient id="brandg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ead08f"/><stop offset="1" stop-color="#b8923f"/></linearGradient></defs><rect width="48" height="48" rx="14" fill="url(#brandg)"/><g fill="none" stroke="#0b0d12" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14V34M9 14H13.5A10 10 0 0 1 13.5 34H9"/><path d="M27 14V34M27 14H31.5A5.5 5.5 0 0 1 31.5 25H27M31 25L36 34"/></g><circle cx="40.5" cy="34" r="2.5" fill="#0b0d12"/></svg><span class="name">David Roderiques</span></a>
     <nav class="desk" aria-label="Sections">
       @for (n of nav; track n.path) {
         <a [routerLink]="n.path" routerLinkActive="on" [routerLinkActiveOptions]="{ exact: n.path === '/' }">{{ n.label }}</a>
